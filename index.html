@@ -47,7 +47,7 @@ a{color:inherit}
 <main>
 <h1>Find your <em>opening.</em></h1>
 <div class="row" style="margin-bottom:16px;flex-wrap:wrap">
-<select aria-label="Collection" id="collection" style="max-width:100%;background:#22251e;color:white;font-weight:bold"><option value="iron">Road to Ironman · 108</option><option value="original">Original library · 255</option><option value="all">All hooks · 363</option></select>
+<select aria-label="Collection" id="collection" style="max-width:100%;background:#22251e;color:white;font-weight:bold"><option value="iron">Real creators · 34</option><option value="ideas">Ironman prompts · 108</option><option value="original">Original templates · 255</option><option value="all">All hooks · 397</option></select>
 <small id="tip"></small></div>
 <label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" id="search" placeholder="Search hooks, topics, creators…" aria-label="Search hooks"><button id="random">Surprise me ↗</button></label>
 <section><select id="topic" aria-label="Niche"><option value="">All niches</option></select>
@@ -56,9 +56,9 @@ a{color:inherit}
 <button id="clear">Reset</button></section>
 <div class="row"><h2 id="count" aria-live="polite"></h2><select id="sort" aria-label="Sort"><option>Featured</option><option>Shortest first</option><option>Most reference views</option><option>Highest reference lift</option></select></div>
 <div id="grid"></div><button id="more">Show more ↓</button>
-<details style="margin:36px 0"><summary style="cursor:pointer">How to use the Ironman series &amp; sources</summary>
+<details style="margin:36px 0"><summary style="cursor:pointer">Sources and how to use this library</summary>
 <p>Lead with the moment that happened today. Put “Day 12” or your actual day number on screen. Show one clip or number that backs up the opening, explain one thing you learned, then close with what you’ll test next. Each topic has six angles and a suggested shot. Adapt the details to your real session.</p>
-<p>These are original writing prompts. The examples below informed the themes. Performance data for the original collection applies only to the reference Reels.</p>
+<p>Real creators links directly to published work. Instagram text and spoken excerpts come from HandlePilot’s opening analysis. Opening summaries describe the scene in our own words. YouTube entries reproduce published titles only. Ironman prompts and Original templates are generated writing ideas. The examples below informed the themes. Performance data for the original collection applies only to the reference Reels.</p>
 <p><a href="https://www.youtube.com/watch?v=zDOWVTrZWj8">Mike Chadwick · week one</a> · <a href="https://www.youtube.com/watch?v=YNhDAIgvEMI">College Ironman training diary</a> · <a href="https://www.youtube.com/watch?v=NIpYhoJcQPk">First Ironman retrospective</a> · <a href="https://www.usatriathlon.org/training-tips/how-to-learn-to-swim">USA Triathlon · swimming</a> · <a href="https://www.usatriathlon.org/articles/training-tips/run-strong-off-the-bike">Bike-to-run sessions</a> · <a href="https://www.ironman.com/sites/default/files/2025-06/BOLTON%20FIRST%20TIMER%20GUIDE%20FINAL.pdf">IRONMAN · first-timer guide</a> · <a href="https://triathlonloop.com/blogs/cycling/how-to-choose-your-first-triathlon-bike">Buying a first bike</a></p></details><p><small>Reference views and lift compare the inspiration Reel with its creator’s usual views. These new hooks have their own wording. <a href="https://handlepilot.com/blog/instagram-reel-hooks">View source data ↗</a></small></p>
 </main>
 <dialog id="editor"><div class="row"><h2>Make it yours</h2><button id="close" aria-label="Close">✕</button></div>
@@ -66,6 +66,369 @@ a{color:inherit}
 <div class="row"><button id="saveDraft">Save draft</button><button class="primary" id="copy">Copy hook</button></div></dialog>
 <script>
 const hooks=[
+ {
+  "creator": "@mlynn_strides",
+  "url": "https://www.instagram.com/reel/DgREZryhzTp/",
+  "category": "Running",
+  "kind": "On-screen text",
+  "line": "NUMBERS ONLY RUNNERS WILL UNDERSTAND:",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · On-screen text",
+  "id": "C1"
+ },
+ {
+  "line": "Day in The Life || College Ironman Athlete S1.12",
+  "url": "https://www.youtube.com/watch?v=YNhDAIgvEMI",
+  "creator": "Nicolas Longo",
+  "views": "3760",
+  "category": "College life",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 3,760 views at lookup",
+  "id": "C2"
+ },
+ {
+  "creator": "@jubdoesit",
+  "url": "https://www.instagram.com/reel/Df-0IYwOlKd/",
+  "category": "Strength",
+  "kind": "Spoken line",
+  "line": "After 2 hours of pressing, I failed again.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Spoken line",
+  "id": "C3"
+ },
+ {
+  "line": "Zero to Ironman | Week 1 of Training | Mike Chadwick",
+  "url": "https://www.youtube.com/watch?v=zDOWVTrZWj8",
+  "creator": "Coach Mike Chadwick",
+  "views": "1752",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 1,752 views at lookup",
+  "id": "C4"
+ },
+ {
+  "creator": "@movementwithjulie",
+  "url": "https://www.instagram.com/reel/DfvZcRyACXb/",
+  "category": "Strength",
+  "kind": "On-screen excerpt",
+  "line": "my SHOULDERS last year vs. TODAY",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · On-screen excerpt",
+  "id": "C5"
+ },
+ {
+  "line": "First Triathlon Brick | Week 1 with TRAINERROAD",
+  "url": "https://www.youtube.com/watch?v=XNo6QbhcQLw",
+  "creator": "Mark Lewis",
+  "views": "5860",
+  "category": "Brick workouts",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 5,860 views at lookup",
+  "id": "C6"
+ },
+ {
+  "creator": "@ianmarkow",
+  "url": "https://www.instagram.com/reel/Df8AXtQAQXv/",
+  "category": "Mobility",
+  "kind": "Opening summary",
+  "line": "A timed stretch challenge leads into a breakdown of the position.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Opening summary",
+  "id": "C7"
+ },
+ {
+  "creator": "@_mikeyoung1",
+  "url": "https://www.instagram.com/reel/Dd9YZonsCZd/",
+  "category": "Strength",
+  "kind": "Opening summary",
+  "line": "A coach promises a decade of training lessons in a one-minute talk.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Opening summary",
+  "id": "C8"
+ },
+ {
+  "creator": "@andry_strong",
+  "url": "https://www.instagram.com/reel/Df2TE1wyJ1X/",
+  "category": "Strength",
+  "kind": "Opening summary",
+  "line": "A lifter goes down under the bar and makes the recovery part of the stunt.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Opening summary",
+  "id": "C9"
+ },
+ {
+  "creator": "@jordanbradburne",
+  "url": "https://www.instagram.com/reel/De-v57ygG8f/",
+  "category": "Strength",
+  "kind": "Opening summary",
+  "line": "The pull-up demonstration starts as the creator calls out a form mistake.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Opening summary",
+  "id": "C10"
+ },
+ {
+  "creator": "@haleighhock",
+  "url": "https://www.instagram.com/reel/DgSmMiCKrX0/",
+  "category": "Strength",
+  "kind": "Opening summary",
+  "line": "A push-up clip answers a question about why gym sessions take three hours.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Opening summary",
+  "id": "C11"
+ },
+ {
+  "creator": "@meghancallaway",
+  "url": "https://www.instagram.com/reel/DgS5r5JCao1/",
+  "category": "Strength",
+  "kind": "Opening summary",
+  "line": "An at-home setup demonstrates how to do reverse hypers.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Opening summary",
+  "id": "C12"
+ },
+ {
+  "creator": "@jubdoesit",
+  "url": "https://www.instagram.com/reel/Df54yZIphmN/",
+  "category": "Strength",
+  "kind": "On-screen text",
+  "line": "17 years old",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · On-screen text",
+  "id": "C13"
+ },
+ {
+  "creator": "@meghancallaway",
+  "url": "https://www.instagram.com/reel/DgVgz1OC-gH/",
+  "category": "Strength",
+  "kind": "Opening summary",
+  "line": "A close-up of the wrist on the bar sets up a question about false grip discomfort.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Opening summary",
+  "id": "C14"
+ },
+ {
+  "creator": "@the_french_fit",
+  "url": "https://www.instagram.com/reel/Df2bFwMvKxb/",
+  "category": "Strength",
+  "kind": "Opening summary",
+  "line": "The countdown starts with the dumbbells already in position for the first squat.",
+  "platform": "Instagram",
+  "note": "Opening documented by HandlePilot · Opening summary",
+  "id": "C15"
+ },
+ {
+  "line": "A Week Of Triathlon Training | Ironman Series Ep. 1",
+  "url": "https://www.youtube.com/watch?v=X-vT7JLEH40",
+  "creator": "Riley Rehl",
+  "views": "354184",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 354,184 views at lookup",
+  "id": "C16"
+ },
+ {
+  "line": "FULL DAY OF HALF IRONMAN TRAINING – triathlon + working full-time",
+  "url": "https://www.youtube.com/watch?v=6KadXmiB1_A",
+  "creator": "Jenna & Miguel - Freestyle Tri",
+  "views": "97412",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 97,412 views at lookup",
+  "id": "C17"
+ },
+ {
+  "line": "Day In The Life Of Ironman Prep | S3.E11",
+  "url": "https://www.youtube.com/watch?v=jd6TQELBhE8",
+  "creator": "Nick Bare",
+  "views": "174568",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 174,568 views at lookup",
+  "id": "C18"
+ },
+ {
+  "line": "24 Mile Run Day | Day In The Life Of Ironman Training",
+  "url": "https://www.youtube.com/watch?v=528Hjbnd8XM",
+  "creator": "Nick Bare",
+  "views": "910032",
+  "category": "Running",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 910,032 views at lookup",
+  "id": "C19"
+ },
+ {
+  "line": "Full Training Day as a Pro Triathlete",
+  "url": "https://www.youtube.com/watch?v=F3rfkfMlGH0",
+  "creator": "Team Charles-Barclay",
+  "views": "620493",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 620,493 views at lookup",
+  "id": "C20"
+ },
+ {
+  "line": "3 Hour Training Days For An Ironman Triathlon | S2.E3",
+  "url": "https://www.youtube.com/watch?v=_pPD1zB8rW8",
+  "creator": "Nick Bare",
+  "views": "498701",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 498,701 views at lookup",
+  "id": "C21"
+ },
+ {
+  "line": "We Answer ALL Your Beginner Triathlon Questions",
+  "url": "https://www.youtube.com/watch?v=5vqih_62ags",
+  "creator": "Global Triathlon Network",
+  "views": "27792",
+  "category": "Triathlon basics",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 27,792 views at lookup",
+  "id": "C22"
+ },
+ {
+  "line": "Transition From The Swim To Bike Faster | Top T1 Tips",
+  "url": "https://www.youtube.com/watch?v=8g5r88pf7HY",
+  "creator": "Global Triathlon Network",
+  "views": "33681",
+  "category": "Triathlon basics",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 33,681 views at lookup",
+  "id": "C23"
+ },
+ {
+  "line": "Becoming A Triathlete | My First Triathlon",
+  "url": "https://www.youtube.com/watch?v=FCCSLPT7xl0",
+  "creator": "Global Triathlon Network",
+  "views": "48377",
+  "category": "Triathlon basics",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 48,377 views at lookup",
+  "id": "C24"
+ },
+ {
+  "line": "9 Essential Tips To Survive Your First Triathlon",
+  "url": "https://www.youtube.com/watch?v=zrCilg-UYFI",
+  "creator": "Global Triathlon Network",
+  "views": "55972",
+  "category": "Triathlon basics",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 55,972 views at lookup",
+  "id": "C25"
+ },
+ {
+  "line": "Full Week of IRONMAN TRAINING | My FIRST Triathlon",
+  "url": "https://www.youtube.com/watch?v=KPWRGP6BY0U",
+  "creator": "Kels And Jay",
+  "views": "2309",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 2,309 views at lookup",
+  "id": "C26"
+ },
+ {
+  "line": "MY FIRST IRONMAN - The End of Preparation (S1E1)",
+  "url": "https://www.youtube.com/watch?v=rmtlNVdHQhQ",
+  "creator": "Garage Training",
+  "views": "124962",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 124,962 views at lookup",
+  "id": "C27"
+ },
+ {
+  "line": "MY FIRST IRONMAN / HOW I TRAINED, WHAT I LEARNED, WHAT TOOLS I USED as a total beginner",
+  "url": "https://www.youtube.com/watch?v=NIpYhoJcQPk",
+  "creator": "Patrick Delorenzi",
+  "views": "51749",
+  "category": "Ironman training",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 51,749 views at lookup",
+  "id": "C28"
+ },
+ {
+  "line": "Triathlon Training Plan | Kickstart Your Triathlon Training | Week 1-2",
+  "url": "https://www.youtube.com/watch?v=0wR4L8JcbQc",
+  "creator": "Global Triathlon Network",
+  "views": "261220",
+  "category": "Triathlon basics",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 261,220 views at lookup",
+  "id": "C29"
+ },
+ {
+  "line": "How To Train For Your First Triathlon | An Introduction To Triathlon Training",
+  "url": "https://www.youtube.com/watch?v=vdreP5AlUfY",
+  "creator": "Global Triathlon Network",
+  "views": "1057623",
+  "category": "Triathlon basics",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 1,057,623 views at lookup",
+  "id": "C30"
+ },
+ {
+  "line": "How to start running?",
+  "url": "https://www.youtube.com/watch?v=lgPmjS20QdU",
+  "creator": "Lucile Woodward",
+  "views": "172982",
+  "category": "Running",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 172,982 views at lookup",
+  "id": "C31"
+ },
+ {
+  "line": "Beginner’s Guide to Running: The Tips I Wish I Knew Starting Out",
+  "url": "https://www.youtube.com/watch?v=twuSS9Uu2p0",
+  "creator": "Doc Lyss Fitness",
+  "views": "144489",
+  "category": "Running",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 144,489 views at lookup",
+  "id": "C32"
+ },
+ {
+  "line": "How to START RUNNING IN 2026 for Beginners!",
+  "url": "https://www.youtube.com/watch?v=cvFr_IDdhus",
+  "creator": "Runna TV",
+  "views": "111914",
+  "category": "Running",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 111,914 views at lookup",
+  "id": "C33"
+ },
+ {
+  "line": "Why the Walk-Run is the Best Way to Start Running",
+  "url": "https://www.youtube.com/watch?v=RzFJx-pXRRU",
+  "creator": "Runna TV",
+  "views": "229006",
+  "category": "Running",
+  "kind": "Video title",
+  "platform": "YouTube",
+  "note": "Published YouTube title · 229,006 views at lookup",
+  "id": "C34"
+ }
+,
  {
   "id": "I001",
   "category": "Getting started",
@@ -2856,11 +3219,14 @@ const featured=['Y01','H021','H030','Y11','H047','H004','Y08','H062','H025'];
 for(const h of hooks){
  const visual=/^\[[^\]]+\]$/.test(h.line);
  h.style=h.kind||(visual?'Visual':h.line.includes('?')?'Question':/^(how |here|watch |save |three |first winter|explain )/i.test(h.line)?'How-to':/\b(i|my|we|our|me|us)\b/i.test(h.line)?'Story':'Statement');
- h.format=visual?'Shot direction':h.line.includes('[')?'Fill in the blanks':'Ready to say';
- h.rank=h.kind?Number(h.id.slice(1)) + (Number(h.id.slice(1))-1)%6*5:featured.includes(h.id)?featured.indexOf(h.id):100+Number(h.id.slice(1));
+ h.format=h.platform || (visual?'Shot direction':h.line.includes('[')?'Fill in the blanks':'Ready to say');
+ h.rank=h.url?Number(h.id.slice(1))-50:h.kind?Number(h.id.slice(1)) + (Number(h.id.slice(1))-1)%6*5:featured.includes(h.id)?featured.indexOf(h.id):100+Number(h.id.slice(1));
 }
 hooks.sort((a,b)=>a.rank-b.rank);
+const formatOptions=el('format').innerHTML;
 function refresh(){
+ el('format').innerHTML=el('collection').value==='iron'?'<option value="">Both platforms</option><option>Instagram</option><option>YouTube</option>':formatOptions;
+
  el("topic").length=1;
  el("style").length=1;
  const pool=hooks.filter(inCollection);
@@ -2868,7 +3234,7 @@ function refresh(){
  for(const name of [...new Set(pool.map(h=>h.category))].sort())el('topic').add(new Option(name,name));
  }
 function inCollection(h){
- return el('collection').value==='all'||(el('collection').value==='iron'?!!h.kind:!h.kind);
+ return el('collection').value==='all'||(el('collection').value==='iron'?!!h.url:el('collection').value==='ideas'?h.id.startsWith('I'):!h.kind);
 }
 refresh();
 let saved={},onlySaved=false,limit=18,matches=[],current;
@@ -2882,8 +3248,17 @@ function edit(h){
  el('draft').value=saved[h.id]||h.line;
  el('copy').textContent='Copy hook';
  el('saveDraft').textContent='Save draft';
- el('info').textContent=h.kind?'Film idea · '+h.note:h.views?'Reference '+h.id+' · '+h.note.split(']')[0].slice(1)+' · '+h.views+' views · '+h.lift+' usual views':h.note;
+ el('info').textContent=h.url?h.creator+' · '+h.note:h.kind?'Film idea · '+h.note:h.views?'Reference '+h.id+' · '+h.note.split(']')[0].slice(1)+' · '+h.views+' views · '+h.lift+' usual views':h.note;
+ if(h.url)el('info').append(' ',sourceLink(h));
  el('editor').showModal();
+}
+function sourceLink(h){
+ const a=document.createElement('a');
+ a.href=h.url;
+ a.textContent=h.creator+' ↗';
+ a.target='_blank';
+ a.rel='noopener noreferrer';
+ return a;
 }
 function views(h){
  return parseFloat(h.views||0)*({M:1e6,K:1e3,B:1e9}[h.views?.at(-1)]||1);
@@ -2897,7 +3272,7 @@ function render(){
   if(el('topic').value&&h.category!==el('topic').value)return false;
   if(el('style').value&&h.style!==el('style').value)return false;
   if(format==='Series starters'?!h.id.startsWith('Y'):format&&format!==h.format)return false;
-  const text=[h.id,h.line,h.category,h.style,h.note,saved[h.id]].join(' ').toLowerCase();
+  const text=[h.id,h.creator,h.platform,h.line,h.category,h.style,h.note,saved[h.id]].join(' ').toLowerCase();
   return terms.every(t=>text.includes(t));
  });
  const sort=el('sort').selectedIndex;
@@ -2905,14 +3280,14 @@ function render(){
  if(sort===2)matches.sort((a,b)=>views(b)-views(a));
  if(sort===3)matches.sort((a,b)=>parseFloat(b.lift||0)-parseFloat(a.lift||0));
  el('count').textContent=matches.length+(matches.length===1?' hook':' hooks');
- el('tip').textContent=el('collection').value==='iron'?'Choose a training topic and an episode style.':'Choose a niche and an opening style.';
+ el('tip').textContent=el('collection').value==='iron'?'Instagram openings and YouTube titles · Tap a creator to watch.':'Choose a niche and an opening style.';
  el('saved').textContent='Saved '+Object.keys(saved).length;
  el('saved').classList.toggle('active',onlySaved);
  el('all').classList.toggle('active',!onlySaved);
  const ironOnly=el('collection').value==='iron';
- el('format').options[4].hidden=ironOnly;
- el('sort').options[2].hidden=ironOnly;
- el('sort').options[3].hidden=ironOnly;
+
+ el('sort').options[2].hidden=el('collection').value!=='original';
+ el('sort').options[3].hidden=el('collection').value!=='original';
  el('more').hidden=matches.length<=limit;
  el('random').disabled=!matches.length;
  el('grid').textContent=matches.length?'':onlySaved&&!Object.keys(saved).length?'Bookmark a hook to save it here.':'No matches. Try a shorter search or reset the filters.';
@@ -2929,6 +3304,11 @@ function render(){
   star.onclick=()=>{if(saved[h.id])delete saved[h.id];else saved[h.id]=h.line;persist()};
   card.querySelector('.line').textContent=saved[h.id]||h.line;
   card.querySelector('footer span').textContent=h.views?'Ref. '+h.views+' views · '+h.lift:h.kind?'Shot idea included':'Series starter';
+  if(h.url){
+   card.querySelector('footer span').replaceChildren(sourceLink(h));
+   card.querySelector('small').textContent=h.platform+' · '+h.category;
+   if(saved[h.id]&&saved[h.id]!==h.line)tag.textContent='Your draft';
+  }
   card.querySelector('.line').onclick=card.querySelector('footer button').onclick=()=>edit(h);
   el('grid').append(card);
  }
@@ -2960,4 +3340,5 @@ el('copy').onclick=async()=>{
 for(const id of ['topic','format','style','search','sort'])el(id).oninput=()=>{limit=18;render()};
 render();
 </script></html>
+
 
