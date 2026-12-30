@@ -1,0 +1,2963 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hookbook • Reel openings</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f6f1;color:#20221e;font:15px Arial,sans-serif}
+header,main{width:min(1140px,92%);margin:auto}
+header,.row,footer,nav,section,label,button{display:flex;align-items:center;gap:10px}
+header,.row,footer{justify-content:space-between}
+header{height:78px;border-bottom:1px solid #dadbd2}
+b{font-size:24px;letter-spacing:-1.4px}
+b i{display:inline-block;background:#dcff67;border-radius:10px;padding:0 8px;font: bold 32px Georgia;vertical-align:middle;margin-right:7px}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select{cursor:pointer;border:1px solid #deded6;background:white;border-radius:24px;padding:11px 16px;font-size:14px}
+button:hover,select:hover{border-color:#777}
+button.active,.primary{background:#21231f;color:white;border-color:#21231f}
+h1{font-size:clamp(40px,6vw,78px);letter-spacing:-.065em;margin:52px 0 28px;line-height:1.04}
+em{font:italic 1.08em Georgia;letter-spacing:-.065em;background:linear-gradient(transparent 68%,#dcff67 68%)}
+label{background:white;border:1px solid #dadbd2;border-radius:16px;padding:9px 10px 9px 20px}
+input{flex:1;min-width:0;border:none;font-size:17px;padding:12px 4px;outline:none}
+label:focus-within{border-color:#415422}
+#random{background:#dcff67;border:none;font-weight:bold;padding:15px 20px}
+section{flex-wrap:wrap;margin:18px 0 36px}
+#clear,nav button,.icon,footer button{background:transparent;border:none;padding:9px}
+nav button.active{background:#e7e8df;color:inherit}
+svg{width:19px;height:19px;flex-shrink:0}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(315px,100%),1fr));gap:16px;margin:16px 0}
+article{background:white;border:1px solid #e0dfd8;border-radius:19px;padding:20px;display:flex;flex-direction:column;min-height:240px}
+small,footer{color:#676b60;font-size:13px}
+.tag{background:#e1edfa;border-radius:7px;padding:6px 9px;font-size:12px;font-weight:600}
+h2{font-size:19px;letter-spacing:-.5px;margin:0}
+.line{font:bold 23px/1.22 Arial;letter-spacing:-.8px;text-align:left;border:none;padding:18px 0 26px;display:block;flex:1;border-radius:0;overflow-wrap:anywhere}
+.line:hover{text-decoration:underline;text-decoration-color:#bcdc44}
+footer{border-top:1px solid #eee;padding-top:10px}
+footer button{color:#20221e;font-weight:bold}
+#more{margin:24px auto}
+dialog{padding:26px;border:0;border-radius:22px;width:min(490px,94%);color:inherit}
+dialog::backdrop{background:#14210e66}
+textarea{width:100%;font-size:22px;line-height:1.3;border:1px solid #ccc;border-radius:12px;margin:20px 0 0;padding:14px;resize:vertical}
+p{line-height:1.55;color:#565951}
+a{color:inherit}
+[hidden]{display:none!important}
+#sort{background:none;border:none;max-width:49%}
+@media(max-width:600px){header{height:66px}nav{gap:0}b{font-size:20px}b i{font-size:26px}h1{margin:36px 0 22px}input{font-size:16px}label{padding:6px 8px}#random{padding:12px;font-size:13px}section{gap:6px;margin-bottom:24px}select{max-width:48%;padding:10px}article{min-height:210px}nav button{font-size:13px}}
+</style>
+<header><b><i>“</i>Hookbook</b><nav><button id="all" class="active">Explore</button><button id="saved">Saved</button></nav></header>
+<main>
+<h1>Find your <em>opening.</em></h1>
+<div class="row" style="margin-bottom:16px;flex-wrap:wrap">
+<select aria-label="Collection" id="collection" style="max-width:100%;background:#22251e;color:white;font-weight:bold"><option value="iron">Road to Ironman · 108</option><option value="original">Original library · 255</option><option value="all">All hooks · 363</option></select>
+<small id="tip"></small></div>
+<label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" id="search" placeholder="Search hooks, topics, creators…" aria-label="Search hooks"><button id="random">Surprise me ↗</button></label>
+<section><select id="topic" aria-label="Niche"><option value="">All niches</option></select>
+<select id="style" aria-label="Opening style"><option value="">All styles</option><option>Question</option><option>Visual</option><option>Story</option><option>How-to</option><option>Statement</option></select>
+<select id="format" aria-label="Format"><option value="">All formats</option><option>Fill in the blanks</option><option>Ready to say</option><option>Shot direction</option><option>Series starters</option></select>
+<button id="clear">Reset</button></section>
+<div class="row"><h2 id="count" aria-live="polite"></h2><select id="sort" aria-label="Sort"><option>Featured</option><option>Shortest first</option><option>Most reference views</option><option>Highest reference lift</option></select></div>
+<div id="grid"></div><button id="more">Show more ↓</button>
+<details style="margin:36px 0"><summary style="cursor:pointer">How to use the Ironman series &amp; sources</summary>
+<p>Lead with the moment that happened today. Put “Day 12” or your actual day number on screen. Show one clip or number that backs up the opening, explain one thing you learned, then close with what you’ll test next. Each topic has six angles and a suggested shot. Adapt the details to your real session.</p>
+<p>These are original writing prompts. The examples below informed the themes. Performance data for the original collection applies only to the reference Reels.</p>
+<p><a href="https://www.youtube.com/watch?v=zDOWVTrZWj8">Mike Chadwick · week one</a> · <a href="https://www.youtube.com/watch?v=YNhDAIgvEMI">College Ironman training diary</a> · <a href="https://www.youtube.com/watch?v=NIpYhoJcQPk">First Ironman retrospective</a> · <a href="https://www.usatriathlon.org/training-tips/how-to-learn-to-swim">USA Triathlon · swimming</a> · <a href="https://www.usatriathlon.org/articles/training-tips/run-strong-off-the-bike">Bike-to-run sessions</a> · <a href="https://www.ironman.com/sites/default/files/2025-06/BOLTON%20FIRST%20TIMER%20GUIDE%20FINAL.pdf">IRONMAN · first-timer guide</a> · <a href="https://triathlonloop.com/blogs/cycling/how-to-choose-your-first-triathlon-bike">Buying a first bike</a></p></details><p><small>Reference views and lift compare the inspiration Reel with its creator’s usual views. These new hooks have their own wording. <a href="https://handlepilot.com/blog/instagram-reel-hooks">View source data ↗</a></small></p>
+</main>
+<dialog id="editor"><div class="row"><h2>Make it yours</h2><button id="close" aria-label="Close">✕</button></div>
+<textarea id="draft" rows="5" aria-label="Edit opening"></textarea><p id="info"></p>
+<div class="row"><button id="saveDraft">Save draft</button><button class="primary" id="copy">Copy hook</button></div></dialog>
+<script>
+const hooks=[
+ {
+  "id": "I001",
+  "category": "Getting started",
+  "note": "Empty bike outline between goggles and shoes → show the next concrete step",
+  "line": "I'm training for my first Ironman. I'm missing the bike.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I002",
+  "category": "Getting started",
+  "note": "Empty bike outline between goggles and shoes → show the next concrete step",
+  "line": "Here's what I can swim, bike and run today.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I003",
+  "category": "Getting started",
+  "note": "Empty bike outline between goggles and shoes → show the next concrete step",
+  "line": "I had to Google what the 140.6 on those stickers meant.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I004",
+  "category": "Getting started",
+  "note": "Empty bike outline between goggles and shoes → show the next concrete step",
+  "line": "Which part of an Ironman would you start with if you owned no bike?",
+  "kind": "Question"
+ },
+ {
+  "id": "I005",
+  "category": "Getting started",
+  "note": "Empty bike outline between goggles and shoes → show the next concrete step",
+  "line": "[Lay out gear for three sports. Leave the middle third empty.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I006",
+  "category": "Getting started",
+  "note": "Empty bike outline between goggles and shoes → show the next concrete step",
+  "line": "Week one ends with a decision about the bike.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I007",
+  "category": "College life",
+  "note": "Class calendar and pool hours → reveal the actual slot",
+  "line": "My training plan forgot I'm in college.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I008",
+  "category": "College life",
+  "note": "Class calendar and pool hours → reveal the actual slot",
+  "line": "I had [minutes] between classes. Here's how much of that I spent swimming.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I009",
+  "category": "College life",
+  "note": "Class calendar and pool hours → reveal the actual slot",
+  "line": "I timed a swim from my dorm door and from the pool wall.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I010",
+  "category": "College life",
+  "note": "Class calendar and pool hours → reveal the actual slot",
+  "line": "Can I fit a swim between two Georgia Tech classes?",
+  "kind": "Question"
+ },
+ {
+  "id": "I011",
+  "category": "College life",
+  "note": "Class calendar and pool hours → reveal the actual slot",
+  "line": "[Start a clock outside class. Stop it at the first stroke.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I012",
+  "category": "College life",
+  "note": "Class calendar and pool hours → reveal the actual slot",
+  "line": "Tomorrow I’m packing my swim bag before my laptop.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I013",
+  "category": "Exam week",
+  "note": "Crossed-out session → show the revised week",
+  "line": "My exam moved. There goes my long ride.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I014",
+  "category": "Exam week",
+  "note": "Crossed-out session → show the revised week",
+  "line": "I planned [sessions] sessions during finals. I got through [actual].",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I015",
+  "category": "Exam week",
+  "note": "Crossed-out session → show the revised week",
+  "line": "Here's how I decide which workout gets the only free hour on my calendar.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I016",
+  "category": "Exam week",
+  "note": "Crossed-out session → show the revised week",
+  "line": "What would you keep if finals took half your training week?",
+  "kind": "Question"
+ },
+ {
+  "id": "I017",
+  "category": "Exam week",
+  "note": "Crossed-out session → show the revised week",
+  "line": "[Cover every exam block with a sticky note. Zoom in on what's left.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I018",
+  "category": "Exam week",
+  "note": "Crossed-out session → show the revised week",
+  "line": "Here's the first workout I'm bringing back after finals.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I019",
+  "category": "Swim basics",
+  "note": "Pool length sign → show the calculation and actual lengths",
+  "line": "I thought I swam [distance]. Then I checked the sign.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I020",
+  "category": "Swim basics",
+  "note": "Pool length sign → show the calculation and actual lengths",
+  "line": "Today I swam [lengths] lengths before my first break.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I021",
+  "category": "Swim basics",
+  "note": "Pool length sign → show the calculation and actual lengths",
+  "line": "My watch says yards. My plan says meters. Here's my math.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I022",
+  "category": "Swim basics",
+  "note": "Pool length sign → show the calculation and actual lengths",
+  "line": "How many lengths of this pool make up my race swim?",
+  "kind": "Question"
+ },
+ {
+  "id": "I023",
+  "category": "Swim basics",
+  "note": "Pool length sign → show the calculation and actual lengths",
+  "line": "[Stack one coin for every length. Slide them over as you swim.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I024",
+  "category": "Swim basics",
+  "note": "Pool length sign → show the calculation and actual lengths",
+  "line": "Next swim, I'm counting lengths and letting the watch count too.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I025",
+  "category": "Swim technique",
+  "note": "Two side views at the same point in the pool → freeze on the change",
+  "line": "I can run for [minutes] minutes. One length of freestyle humbled me.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I026",
+  "category": "Swim technique",
+  "note": "Two side views at the same point in the pool → freeze on the change",
+  "line": "I finally made it to the wall without [specific struggle].",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I027",
+  "category": "Swim technique",
+  "note": "Two side views at the same point in the pool → freeze on the change",
+  "line": "I filmed one lap to see what my head does when I breathe.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I028",
+  "category": "Swim technique",
+  "note": "Two side views at the same point in the pool → freeze on the change",
+  "line": "Can you spot what changes when I turn for air?",
+  "kind": "Question"
+ },
+ {
+  "id": "I029",
+  "category": "Swim technique",
+  "note": "Two side views at the same point in the pool → freeze on the change",
+  "line": "[Freeze before the breath. Draw a line along the water.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I030",
+  "category": "Swim technique",
+  "note": "Two side views at the same point in the pool → freeze on the change",
+  "line": "Next week I'm filming this exact angle again.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I031",
+  "category": "Swim progress",
+  "note": "Two dated watch screens → compare distance, rest and effort",
+  "line": "These swims took the same time. Look at the breaks.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I032",
+  "category": "Swim progress",
+  "note": "Two dated watch screens → compare distance, rest and effort",
+  "line": "Last month I stopped [number] times. Today I stopped [number].",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I033",
+  "category": "Swim progress",
+  "note": "Two dated watch screens → compare distance, rest and effort",
+  "line": "Here's what my pace per 100 actually means.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I034",
+  "category": "Swim progress",
+  "note": "Two dated watch screens → compare distance, rest and effort",
+  "line": "Did I swim faster or just spend less time at the wall?",
+  "kind": "Question"
+ },
+ {
+  "id": "I035",
+  "category": "Swim progress",
+  "note": "Two dated watch screens → compare distance, rest and effort",
+  "line": "[Split the screen at the first push-off. Keep both clocks running.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I036",
+  "category": "Swim progress",
+  "note": "Two dated watch screens → compare distance, rest and effort",
+  "line": "I'm keeping the distance fixed for my next check-in.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I037",
+  "category": "Finding a bike",
+  "note": "Blur the seller's details → show listing and complete budget",
+  "line": "I found a bike in my budget. Then I added pedals.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I038",
+  "category": "Finding a bike",
+  "note": "Blur the seller's details → show listing and complete budget",
+  "line": "I've looked at [number] used bikes. Only [number] made the shortlist.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I039",
+  "category": "Finding a bike",
+  "note": "Blur the seller's details → show listing and complete budget",
+  "line": "Here's what I ask a seller before I drive across town.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I040",
+  "category": "Finding a bike",
+  "note": "Blur the seller's details → show listing and complete budget",
+  "line": "Would you buy this used bike with [budget] left for everything else?",
+  "kind": "Question"
+ },
+ {
+  "id": "I041",
+  "category": "Finding a bike",
+  "note": "Blur the seller's details → show listing and complete budget",
+  "line": "[Reveal each extra cost on top of the listing price.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I042",
+  "category": "Finding a bike",
+  "note": "Blur the seller's details → show listing and complete budget",
+  "line": "Tomorrow I'm taking this shortlist to a bike shop.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I043",
+  "category": "Bike skills",
+  "note": "Stationary trainer close-up → show the mechanism",
+  "line": "This tiny piece of metal is why I was nervous about stopping.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I044",
+  "category": "Bike skills",
+  "note": "Stationary trainer close-up → show the mechanism",
+  "line": "Today I practiced getting out of the pedals [number] times.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I045",
+  "category": "Bike skills",
+  "note": "Stationary trainer close-up → show the mechanism",
+  "line": "I finally understand why they're called clipless when you clip in.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I046",
+  "category": "Bike skills",
+  "note": "Stationary trainer close-up → show the mechanism",
+  "line": "Can you tell which way my heel moves to get out?",
+  "kind": "Question"
+ },
+ {
+  "id": "I047",
+  "category": "Bike skills",
+  "note": "Stationary trainer close-up → show the mechanism",
+  "line": "[Film the cleat clicking in and out on a stationary bike.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I048",
+  "category": "Bike skills",
+  "note": "Stationary trainer close-up → show the mechanism",
+  "line": "Next up, the part of riding I can't practice in my room.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I049",
+  "category": "Bike data",
+  "note": "Show cadence and speed side by side → reveal gear change",
+  "line": "My legs were moving faster. The bike wasn't.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I050",
+  "category": "Bike data",
+  "note": "Show cadence and speed side by side → reveal gear change",
+  "line": "I held [cadence] for [time] today. Here's how it felt.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I051",
+  "category": "Bike data",
+  "note": "Show cadence and speed side by side → reveal gear change",
+  "line": "Cadence confused me until I put tape on one crank.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I052",
+  "category": "Bike data",
+  "note": "Show cadence and speed side by side → reveal gear change",
+  "line": "How many times do my feet go around in ten seconds?",
+  "kind": "Question"
+ },
+ {
+  "id": "I053",
+  "category": "Bike data",
+  "note": "Show cadence and speed side by side → reveal gear change",
+  "line": "[Count one pedal's rotations in slow motion. Multiply by six.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I054",
+  "category": "Bike data",
+  "note": "Show cadence and speed side by side → reveal gear change",
+  "line": "Tomorrow I'm hiding the speed field and watching one other number.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I055",
+  "category": "Running",
+  "note": "Same route marker → reveal splits and effort",
+  "line": "The hardest part of today's run was letting someone pass.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I056",
+  "category": "Running",
+  "note": "Same route marker → reveal splits and effort",
+  "line": "Same campus loop, [time] apart. Here's what felt different.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I057",
+  "category": "Running",
+  "note": "Same route marker → reveal splits and effort",
+  "line": "My watch shows two paces. Here's which one I'm reading mid-run.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I058",
+  "category": "Running",
+  "note": "Same route marker → reveal splits and effort",
+  "line": "Which mile do you think felt hardest from these splits?",
+  "kind": "Question"
+ },
+ {
+  "id": "I059",
+  "category": "Running",
+  "note": "Same route marker → reveal splits and effort",
+  "line": "[Hide the paces. Show each mile's face cam before the numbers.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I060",
+  "category": "Running",
+  "note": "Same route marker → reveal splits and effort",
+  "line": "I want to see how this loop feels after a ride.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I061",
+  "category": "Brick workouts",
+  "note": "Bike shoes beside running shoes → first few strides",
+  "line": "I know how to run. My legs forgot when I got off the bike.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I062",
+  "category": "Brick workouts",
+  "note": "Bike shoes beside running shoes → first few strides",
+  "line": "I just finished my first bike-to-run session. Here's the first minute.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I063",
+  "category": "Brick workouts",
+  "note": "Bike shoes beside running shoes → first few strides",
+  "line": "A triathlete told me to do a brick. I had to look it up.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I064",
+  "category": "Brick workouts",
+  "note": "Bike shoes beside running shoes → first few strides",
+  "line": "How different is my first mile after a bike ride?",
+  "kind": "Question"
+ },
+ {
+  "id": "I065",
+  "category": "Brick workouts",
+  "note": "Bike shoes beside running shoes → first few strides",
+  "line": "[Match cut a spinning pedal to a running shoe landing.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I066",
+  "category": "Brick workouts",
+  "note": "Bike shoes beside running shoes → first few strides",
+  "line": "Next time I'll compare this mile with a fresh one.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I067",
+  "category": "Transitions",
+  "note": "Start timer at the rack → show slowest step",
+  "line": "I lost [seconds] seconds standing completely still.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I068",
+  "category": "Transitions",
+  "note": "Start timer at the rack → show slowest step",
+  "line": "My second practice transition took [time]. Here's where I saved time.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I069",
+  "category": "Transitions",
+  "note": "Start timer at the rack → show slowest step",
+  "line": "T1 and T2 finally made sense when I laid my gear out in order.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I070",
+  "category": "Transitions",
+  "note": "Start timer at the rack → show slowest step",
+  "line": "How long does it actually take me to switch sports?",
+  "kind": "Question"
+ },
+ {
+  "id": "I071",
+  "category": "Transitions",
+  "note": "Start timer at the rack → show slowest step",
+  "line": "[Overhead shot of the changeover. Circle every item you touch twice.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I072",
+  "category": "Transitions",
+  "note": "Start timer at the rack → show slowest step",
+  "line": "Tomorrow I'm moving one thing on this towel and timing it again.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I073",
+  "category": "Food and water",
+  "note": "Pack the bottles and pockets → lay out what came back",
+  "line": "Here's everything I carried on my ride and what came home.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I074",
+  "category": "Food and water",
+  "note": "Pack the bottles and pockets → lay out what came back",
+  "line": "I tried [food] on today's ride. Here's what it was like to eat on the move.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I075",
+  "category": "Food and water",
+  "note": "Pack the bottles and pockets → lay out what came back",
+  "line": "I confused one serving with one packet until I read this label.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I076",
+  "category": "Food and water",
+  "note": "Pack the bottles and pockets → lay out what came back",
+  "line": "Can I open this snack with cold hands?",
+  "kind": "Question"
+ },
+ {
+  "id": "I077",
+  "category": "Food and water",
+  "note": "Pack the bottles and pockets → lay out what came back",
+  "line": "[Compare the full pockets before the ride with leftovers afterward.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I078",
+  "category": "Food and water",
+  "note": "Pack the bottles and pockets → lay out what came back",
+  "line": "Next ride I'm changing the packaging and keeping the snack.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I079",
+  "category": "Budget",
+  "note": "Receipt stack → actual spending by category",
+  "line": "The bike was obvious. These five little charges weren't.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I080",
+  "category": "Budget",
+  "note": "Receipt stack → actual spending by category",
+  "line": "This week training cost me [amount]. Here's every receipt.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I081",
+  "category": "Budget",
+  "note": "Receipt stack → actual spending by category",
+  "line": "I split my Ironman spending into one-time costs and repeat purchases.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I082",
+  "category": "Budget",
+  "note": "Receipt stack → actual spending by category",
+  "line": "How much does one pool visit cost me if I count every visit this month?",
+  "kind": "Question"
+ },
+ {
+  "id": "I083",
+  "category": "Budget",
+  "note": "Receipt stack → actual spending by category",
+  "line": "[Build the total one receipt at a time. Reveal the biggest category last.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I084",
+  "category": "Budget",
+  "note": "Receipt stack → actual spending by category",
+  "line": "Next month I'm tracking the cost per hour of training.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I085",
+  "category": "Rest days",
+  "note": "Blank training square → show a real off-day routine",
+  "line": "Today's Ironman update has zero miles in it.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I086",
+  "category": "Rest days",
+  "note": "Blank training square → show a real off-day routine",
+  "line": "I took a day off. Here's what happened to my weekly total.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I087",
+  "category": "Rest days",
+  "note": "Blank training square → show a real off-day routine",
+  "line": "Here's how I tell a planned rest day from a session I missed in my log.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I088",
+  "category": "Rest days",
+  "note": "Blank training square → show a real off-day routine",
+  "line": "What do you film on a day with no workout?",
+  "kind": "Question"
+ },
+ {
+  "id": "I089",
+  "category": "Rest days",
+  "note": "Blank training square → show a real off-day routine",
+  "line": "[Show the watch charging while you go about an ordinary day.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I090",
+  "category": "Rest days",
+  "note": "Blank training square → show a real off-day routine",
+  "line": "Tomorrow's check-in starts with how I feel before the workout.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I091",
+  "category": "Weekly recap",
+  "note": "Three progress bars → compare plan with completed sessions",
+  "line": "One sport got all my attention this week. Guess which.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I092",
+  "category": "Weekly recap",
+  "note": "Three progress bars → compare plan with completed sessions",
+  "line": "Week [number] in [hours] hours, [sessions] sessions and one surprise.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I093",
+  "category": "Weekly recap",
+  "note": "Three progress bars → compare plan with completed sessions",
+  "line": "Adding swim, bike and run miles hid something about my week. Look at hours.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I094",
+  "category": "Weekly recap",
+  "note": "Three progress bars → compare plan with completed sessions",
+  "line": "Which sport took the most time for the fewest miles?",
+  "kind": "Question"
+ },
+ {
+  "id": "I095",
+  "category": "Weekly recap",
+  "note": "Three progress bars → compare plan with completed sessions",
+  "line": "[Show the week as miles. Switch the exact same sessions to minutes.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I096",
+  "category": "Weekly recap",
+  "note": "Three progress bars → compare plan with completed sessions",
+  "line": "This is the one number I'm checking again next Sunday.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I097",
+  "category": "Setbacks",
+  "note": "Original plan beside actual footage → show the adjustment",
+  "line": "I got all the way to the pool before I read this sign.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I098",
+  "category": "Setbacks",
+  "note": "Original plan beside actual footage → show the adjustment",
+  "line": "Today's plan lasted [minutes] minutes before [setback].",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I099",
+  "category": "Setbacks",
+  "note": "Original plan beside actual footage → show the adjustment",
+  "line": "Here's the backup plan I wish I'd made before leaving campus.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I100",
+  "category": "Setbacks",
+  "note": "Original plan beside actual footage → show the adjustment",
+  "line": "What would you do with a free hour and a closed pool?",
+  "kind": "Question"
+ },
+ {
+  "id": "I101",
+  "category": "Setbacks",
+  "note": "Original plan beside actual footage → show the adjustment",
+  "line": "[Cut from a packed bag to a locked door. Hold for one beat.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I102",
+  "category": "Setbacks",
+  "note": "Original plan beside actual footage → show the adjustment",
+  "line": "I put one extra check on tomorrow's calendar.",
+  "kind": "Next episode"
+ },
+ {
+  "id": "I103",
+  "category": "Race prep",
+  "note": "Official race map → trace the route between disciplines",
+  "line": "I studied the race course and missed the part I'd have to walk.",
+  "kind": "Daily diary"
+ },
+ {
+  "id": "I104",
+  "category": "Race prep",
+  "note": "Official race map → trace the route between disciplines",
+  "line": "Today I found [detail] in the athlete guide that changed my packing list.",
+  "kind": "Progress update"
+ },
+ {
+  "id": "I105",
+  "category": "Race prep",
+  "note": "Official race map → trace the route between disciplines",
+  "line": "Here's how I found bike out and run out on my race map.",
+  "kind": "Beginner lesson"
+ },
+ {
+  "id": "I106",
+  "category": "Race prep",
+  "note": "Official race map → trace the route between disciplines",
+  "line": "Could you find your bike in a crowd of racks like this?",
+  "kind": "Question"
+ },
+ {
+  "id": "I107",
+  "category": "Race prep",
+  "note": "Official race map → trace the route between disciplines",
+  "line": "[Trace the swim exit to the bike rack with a finger. Start the clock.]",
+  "kind": "Visual"
+ },
+ {
+  "id": "I108",
+  "category": "Race prep",
+  "note": "Official race map → trace the route between disciplines",
+  "line": "Tomorrow I'm walking through race morning with this map.",
+  "kind": "Next episode"
+ }
+,
+ {
+  "id": "Y01",
+  "line": "I picked an Ironman. I still need a bike.",
+  "category": "Fitness",
+  "note": "Dotted bike outline → first bike search",
+  "views": ""
+ },
+ {
+  "id": "Y02",
+  "line": "I can run. Can I run after a ride?",
+  "category": "Fitness",
+  "note": "Bike shoes beside running shoes → first transition",
+  "views": ""
+ },
+ {
+  "id": "Y03",
+  "line": "My first triathlon expense surprised me.",
+  "category": "Fitness",
+  "note": "Cropped receipt → reveal the item and total",
+  "views": ""
+ },
+ {
+  "id": "Y04",
+  "line": "Here's where my training plan meets my class schedule.",
+  "category": "Fitness",
+  "note": "Overlapping calendar blocks → revised week",
+  "views": ""
+ },
+ {
+  "id": "Y05",
+  "line": "How far can I swim before my form falls apart?",
+  "category": "Fitness",
+  "note": "Pool clock → compare early and late strokes",
+  "views": ""
+ },
+ {
+  "id": "Y06",
+  "line": "Utah calls this a scone.",
+  "category": "Travel",
+  "note": "Tear it open → taste and compare",
+  "views": ""
+ },
+ {
+  "id": "Y07",
+  "line": "Which Utah food would you drive back for?",
+  "category": "Travel",
+  "note": "Three dishes → one repeat order",
+  "views": ""
+ },
+ {
+  "id": "Y08",
+  "line": "Can you tell which of these shots is Alaska at noon?",
+  "category": "Travel",
+  "note": "Three skies → timestamp reveal",
+  "views": ""
+ },
+ {
+  "id": "Y09",
+  "line": "I brought three cameras to Alaska. Which one lasted longest?",
+  "category": "Travel",
+  "note": "Battery readings → actual runtimes under stated conditions",
+  "views": ""
+ },
+ {
+  "id": "Y10",
+  "line": "America the Beautiful, one gas station meal at a time.",
+  "category": "Travel",
+  "note": "State sign and food bag → first bite and price",
+  "views": ""
+ },
+ {
+  "id": "Y11",
+  "line": "Both clips say 4K. Look at the trees.",
+  "category": "Filmmaking",
+  "note": "Matched crops → trace original and backup",
+  "views": ""
+ },
+ {
+  "id": "Y12",
+  "line": "Can you tell which shot came from my phone?",
+  "category": "Filmmaking",
+  "note": "Blind split screen → camera reveal",
+  "views": ""
+ },
+ {
+  "id": "Y13",
+  "line": "My footage changed color between these two windows.",
+  "category": "Filmmaking",
+  "note": "Same frame in two players → show the setting tested",
+  "views": ""
+ },
+ {
+  "id": "Y14",
+  "line": "What happens if I let AI cut every pause?",
+  "category": "Filmmaking",
+  "note": "Raw waveform → hear both versions",
+  "views": ""
+ },
+ {
+  "id": "Y15",
+  "line": "This bike only exists for six frames.",
+  "category": "Filmmaking",
+  "note": "Blink outline → scrub the timeline to verify or adjust the count",
+  "views": ""
+ },
+ {
+  "id": "H001",
+  "line": "What could you bring home for [price] that says “I remembered”?",
+  "category": "Relationships",
+  "note": "[@doriancarlisle_](https://www.instagram.com/doriancarlisle_/)",
+  "views": "4.9M",
+  "lift": "505x"
+ },
+ {
+  "id": "H016",
+  "line": "When they say “come over,” this is what I picture.",
+  "category": "Relationships",
+  "note": "[@doriancarlisle_](https://www.instagram.com/doriancarlisle_/)",
+  "views": "739K",
+  "lift": "77x"
+ },
+ {
+  "id": "H002",
+  "line": "My [person] can tell I booked another trip from one emoji.",
+  "category": "Travel",
+  "note": "[@b__travelingplaces](https://www.instagram.com/b__travelingplaces/)",
+  "views": "319K",
+  "lift": "230x"
+ },
+ {
+  "id": "H005",
+  "line": "I came for [dish]. I went back for dessert.",
+  "category": "Travel",
+  "note": "[@montana.ontour](https://www.instagram.com/montana.ontour/)",
+  "views": "1.3M",
+  "lift": "131x"
+ },
+ {
+  "id": "H009",
+  "line": "I almost left [beach] before the best part started.",
+  "category": "Travel",
+  "note": "[@yourtravelchokri](https://www.instagram.com/yourtravelchokri/)",
+  "views": "1.5M",
+  "lift": "104x"
+ },
+ {
+  "id": "H011",
+  "line": "I got a table at [place]. Now I need a date.",
+  "category": "Travel",
+  "note": "[@_jkrow](https://www.instagram.com/_jkrow/)",
+  "views": "2.4M",
+  "lift": "99x"
+ },
+ {
+  "id": "H012",
+  "line": "[Walk toward an ordinary vehicle. Open the door onto a different world.]",
+  "category": "Travel",
+  "note": "[@buslifeforme](https://www.instagram.com/buslifeforme/)",
+  "views": "2.9M",
+  "lift": "95x"
+ },
+ {
+  "id": "H021",
+  "line": "Would you sit through [ordeal] for this view?",
+  "category": "Travel",
+  "note": "[@_jkrow](https://www.instagram.com/_jkrow/)",
+  "views": "1.6M",
+  "lift": "64x"
+ },
+ {
+  "id": "H029",
+  "line": "If you grew up in [place], you can hear this photo.",
+  "category": "Travel",
+  "note": "[@sofiaumerali](https://www.instagram.com/sofiaumerali/)",
+  "views": "690K",
+  "lift": "45x"
+ },
+ {
+  "id": "H039",
+  "line": "[Leave the camera beside the bowl. Let the visitor enter.]",
+  "category": "Travel",
+  "note": "[@mylife_in_arizona_](https://www.instagram.com/mylife_in_arizona_/)",
+  "views": "736K",
+  "lift": "37x"
+ },
+ {
+  "id": "H046",
+  "line": "Explain your job like I'm your little cousin.",
+  "category": "Travel",
+  "note": "[@mindyonthemove](https://www.instagram.com/mindyonthemove/)",
+  "views": "1.3M",
+  "lift": "31x"
+ },
+ {
+  "id": "H054",
+  "line": "Play this for [person] and watch their face.",
+  "category": "Travel",
+  "note": "[@d.gaf](https://www.instagram.com/d.gaf/)",
+  "views": "464K",
+  "lift": "28x"
+ },
+ {
+  "id": "H061",
+  "line": "Give me [small kindness] while I'm here to enjoy it.",
+  "category": "Travel",
+  "note": "[@abbietravelin](https://www.instagram.com/abbietravelin/)",
+  "views": "370K",
+  "lift": "25x"
+ },
+ {
+  "id": "H062",
+  "line": "Our best view of [region] came with a gas receipt.",
+  "category": "Travel",
+  "note": "[@theadventuredocs](https://www.instagram.com/theadventuredocs/)",
+  "views": "446K",
+  "lift": "25x"
+ },
+ {
+  "id": "H067",
+  "line": "A [local animal] wakes up to this for free.",
+  "category": "Travel",
+  "note": "[@saltyvagabonds](https://www.instagram.com/saltyvagabonds/)",
+  "views": "267K",
+  "lift": "23x"
+ },
+ {
+  "id": "H074",
+  "line": "[Animate the route until it stops at the obstacle.]",
+  "category": "Travel",
+  "note": "[@surf.travel.explore](https://www.instagram.com/surf.travel.explore/)",
+  "views": "133K",
+  "lift": "20x"
+ },
+ {
+  "id": "H078",
+  "line": "Day [number] in [place]. Today my host chose the plan.",
+  "category": "Travel",
+  "note": "[@journeyious](https://www.instagram.com/journeyious/)",
+  "views": "2M",
+  "lift": "19x"
+ },
+ {
+  "id": "H079",
+  "line": "What does a good day sound like? [Cut to location audio.]",
+  "category": "Travel",
+  "note": "[@n.sisson](https://www.instagram.com/n.sisson/)",
+  "views": "520K",
+  "lift": "19x"
+ },
+ {
+  "id": "H086",
+  "line": "[Let the silhouette imitate a machine before revealing the person.]",
+  "category": "Travel",
+  "note": "[@too.far.toby](https://www.instagram.com/too.far.toby/)",
+  "views": "721K",
+  "lift": "17x"
+ },
+ {
+  "id": "H088",
+  "line": "Day [number] of learning [skill] where it started.",
+  "category": "Travel",
+  "note": "[@chelseaatravels](https://www.instagram.com/chelseaatravels/)",
+  "views": "200K",
+  "lift": "17x"
+ },
+ {
+  "id": "H100",
+  "line": "Which friend would you trust with the keys on this route?",
+  "category": "Travel",
+  "note": "[@n.sisson](https://www.instagram.com/n.sisson/)",
+  "views": "427K",
+  "lift": "15x"
+ },
+ {
+  "id": "H101",
+  "line": "My family thinks we travel like this. Here's the airport footage.",
+  "category": "Travel",
+  "note": "[@travelling.and.love](https://www.instagram.com/travelling.and.love/)",
+  "views": "201K",
+  "lift": "15x"
+ },
+ {
+  "id": "H108",
+  "line": "Here's every transfer between [starting point] and [island].",
+  "category": "Travel",
+  "note": "[@baliuntold](https://www.instagram.com/baliuntold/)",
+  "views": "65K",
+  "lift": "14x"
+ },
+ {
+  "id": "H110",
+  "line": "Three things I'd put in the car before driving to [park].",
+  "category": "Travel",
+  "note": "[@roadtripandconnect](https://www.instagram.com/roadtripandconnect/)",
+  "views": "32K",
+  "lift": "13x"
+ },
+ {
+  "id": "H112",
+  "line": "[Show the animal watching the door. Reveal who's outside.]",
+  "category": "Travel",
+  "note": "[@evazubeck](https://www.instagram.com/evazubeck/)",
+  "views": "3.7M",
+  "lift": "13x"
+ },
+ {
+  "id": "H115",
+  "line": "[Play one round of rock paper scissors. Reveal the stakes.]",
+  "category": "Travel",
+  "note": "[@noraandkhalid](https://www.instagram.com/noraandkhalid/)",
+  "views": "24M",
+  "lift": "12x"
+ },
+ {
+  "id": "H119",
+  "line": "[Start with a tiny boat in a very big landscape.]",
+  "category": "Travel",
+  "note": "[@saritawanders](https://www.instagram.com/saritawanders/)",
+  "views": "454K",
+  "lift": "11x"
+ },
+ {
+  "id": "H125",
+  "line": "Can someone from [city] explain what I'm looking at?",
+  "category": "Travel",
+  "note": "[@sofiaumerali](https://www.instagram.com/sofiaumerali/)",
+  "views": "170K",
+  "lift": "11x"
+ },
+ {
+  "id": "H132",
+  "line": "How was [city]? Let me answer with three sounds.",
+  "category": "Travel",
+  "note": "[@therealinsidetraveller](https://www.instagram.com/therealinsidetraveller/)",
+  "views": "73K",
+  "lift": "10x"
+ },
+ {
+  "id": "H142",
+  "line": "[Match two different landscapes on the same circular shape.]",
+  "category": "Travel",
+  "note": "[@outdoorbrooke](https://www.instagram.com/outdoorbrooke/)",
+  "views": "535K",
+  "lift": "9.6x"
+ },
+ {
+  "id": "H146",
+  "line": "Would I go back to [city] with only one weekend?",
+  "category": "Travel",
+  "note": "[@therealinsidetraveller](https://www.instagram.com/therealinsidetraveller/)",
+  "views": "67K",
+  "lift": "9.4x"
+ },
+ {
+  "id": "H151",
+  "line": "How did we get through [hard season]? Our calendar tells the story.",
+  "category": "Travel",
+  "note": "[@buslifeforme](https://www.instagram.com/buslifeforme/)",
+  "views": "277K",
+  "lift": "8.9x"
+ },
+ {
+  "id": "H154",
+  "line": "I thought this color only existed in edited photos.",
+  "category": "Travel",
+  "note": "[@saritawanders](https://www.instagram.com/saritawanders/)",
+  "views": "349K",
+  "lift": "8.8x"
+ },
+ {
+  "id": "H156",
+  "line": "[Race the strollers into frame. Cut to the sleeping passengers.]",
+  "category": "Travel",
+  "note": "[@louiscole](https://www.instagram.com/louiscole/)",
+  "views": "366K",
+  "lift": "8.6x"
+ },
+ {
+  "id": "H173",
+  "line": "We had [seconds] to decide whether to turn back.",
+  "category": "Travel",
+  "note": "[@surf.travel.explore](https://www.instagram.com/surf.travel.explore/)",
+  "views": "48K",
+  "lift": "7.4x"
+ },
+ {
+  "id": "H180",
+  "line": "First winter in [place]? Here's what I used every day.",
+  "category": "Travel",
+  "note": "[@travel.lita](https://www.instagram.com/travel.lita/)",
+  "views": "52K",
+  "lift": "7.1x"
+ },
+ {
+  "id": "H191",
+  "line": "We followed a [distance] trail to a pool in the mountains.",
+  "category": "Travel",
+  "note": "[@thisworldtraveled](https://www.instagram.com/thisworldtraveled/)",
+  "views": "117K",
+  "lift": "6.7x"
+ },
+ {
+  "id": "H195",
+  "line": "I left a camera outside [location] overnight.",
+  "category": "Travel",
+  "note": "[@mylife_in_arizona_](https://www.instagram.com/mylife_in_arizona_/)",
+  "views": "132K",
+  "lift": "6.7x"
+ },
+ {
+  "id": "H198",
+  "line": "I wrapped [inside joke] as a holiday gift.",
+  "category": "Travel",
+  "note": "[@too.far.toby](https://www.instagram.com/too.far.toby/)",
+  "views": "274K",
+  "lift": "6.5x"
+ },
+ {
+  "id": "H205",
+  "line": "Day [number] at [school]. I finally understood the first lesson.",
+  "category": "Travel",
+  "note": "[@chelseaatravels](https://www.instagram.com/chelseaatravels/)",
+  "views": "72K",
+  "lift": "6.2x"
+ },
+ {
+  "id": "H217",
+  "line": "[Person] never used to [chore]. Then we got [object].",
+  "category": "Travel",
+  "note": "[@noraandkhalid](https://www.instagram.com/noraandkhalid/)",
+  "views": "11M",
+  "lift": "5.7x"
+ },
+ {
+  "id": "H222",
+  "line": "[Lift the board across the lens. Drop it at the waterline.]",
+  "category": "Travel",
+  "note": "[@d.gaf](https://www.instagram.com/d.gaf/)",
+  "views": "92K",
+  "lift": "5.6x"
+ },
+ {
+  "id": "H223",
+  "line": "The most scenic place I've ever had to [mundane task].",
+  "category": "Travel",
+  "note": "[@explorefordays](https://www.instagram.com/explorefordays/)",
+  "views": "62K",
+  "lift": "5.6x"
+ },
+ {
+  "id": "H225",
+  "line": "[Start with a line in the sand. Reveal what it measures.]",
+  "category": "Travel",
+  "note": "[@stokedfortravel](https://www.instagram.com/stokedfortravel/)",
+  "views": "15K",
+  "lift": "5.4x"
+ },
+ {
+  "id": "H229",
+  "line": "Save these [number] stops for your next drive across [state].",
+  "category": "Travel",
+  "note": "[@roadtripandconnect](https://www.instagram.com/roadtripandconnect/)",
+  "views": "14K",
+  "lift": "5.3x"
+ },
+ {
+  "id": "H233",
+  "line": "Today's forecast looks like a scene from [film].",
+  "category": "Travel",
+  "note": "[@outdoorbrooke](https://www.instagram.com/outdoorbrooke/)",
+  "views": "294K",
+  "lift": "5.3x"
+ },
+ {
+  "id": "H239",
+  "line": "One winter day in [town], from first coffee to last train.",
+  "category": "Travel",
+  "note": "[@twowanderingsoles](https://www.instagram.com/twowanderingsoles/)",
+  "views": "52K",
+  "lift": "5.1x"
+ },
+ {
+  "id": "H003",
+  "line": "I had [seconds] to impress [person]. I used all of them.",
+  "category": "Fitness",
+  "note": "[@vellkunio](https://www.instagram.com/vellkunio/)",
+  "views": "1M",
+  "lift": "210x"
+ },
+ {
+  "id": "H013",
+  "line": "I kept saying “just one more year” until [milestone].",
+  "category": "Fitness",
+  "note": "[@ken_tarafa](https://www.instagram.com/ken_tarafa/)",
+  "views": "442K",
+  "lift": "80x"
+ },
+ {
+  "id": "H030",
+  "line": "I spent [years] learning this. Give me one minute.",
+  "category": "Fitness",
+  "note": "[@_mikeyoung1](https://www.instagram.com/_mikeyoung1/)",
+  "views": "1.3M",
+  "lift": "44x"
+ },
+ {
+  "id": "H045",
+  "line": "I thought [goal] was just a matter of [habit].",
+  "category": "Fitness",
+  "note": "[@chloealorraine](https://www.instagram.com/chloealorraine/)",
+  "views": "130K",
+  "lift": "33x"
+ },
+ {
+  "id": "H047",
+  "line": "[Show the recovery first. Replay the wobble in slow motion.]",
+  "category": "Fitness",
+  "note": "[@andry_strong](https://www.instagram.com/andry_strong/)",
+  "views": "3.9M",
+  "lift": "30x"
+ },
+ {
+  "id": "H056",
+  "line": "[Start with both feet leaving the floor. Reveal the challenge.]",
+  "category": "Fitness",
+  "note": "[@jordanbradburne](https://www.instagram.com/jordanbradburne/)",
+  "views": "1M",
+  "lift": "27x"
+ },
+ {
+  "id": "H064",
+  "line": "What happens five seconds into [skill]?",
+  "category": "Fitness",
+  "note": "[@ianmarkow](https://www.instagram.com/ianmarkow/)",
+  "views": "183K",
+  "lift": "24x"
+ },
+ {
+  "id": "H070",
+  "line": "Attempt [number]. I made it one second farther.",
+  "category": "Fitness",
+  "note": "[@jubdoesit](https://www.instagram.com/jubdoesit/)",
+  "views": "709K",
+  "lift": "22x"
+ },
+ {
+  "id": "H073",
+  "line": "[Let the background character take over the scene.]",
+  "category": "Fitness",
+  "note": "[@average2jacked](https://www.instagram.com/average2jacked/)",
+  "views": "133K",
+  "lift": "22x"
+ },
+ {
+  "id": "H109",
+  "line": "Where did my entire afternoon at [place] go?",
+  "category": "Fitness",
+  "note": "[@haleighhock](https://www.instagram.com/haleighhock/)",
+  "views": "148K",
+  "lift": "13x"
+ },
+ {
+  "id": "H111",
+  "line": "Same angle, one year apart. Here's what changed in my routine.",
+  "category": "Fitness",
+  "note": "[@movementwithjulie](https://www.instagram.com/movementwithjulie/)",
+  "views": "844K",
+  "lift": "13x"
+ },
+ {
+  "id": "H141",
+  "line": "How I practice [movement] at home with [everyday object].",
+  "category": "Fitness",
+  "note": "[@meghancallaway](https://www.instagram.com/meghancallaway/)",
+  "views": "179K",
+  "lift": "9.6x"
+ },
+ {
+  "id": "H161",
+  "line": "[Open on the reflection. Flip to reveal the sky.]",
+  "category": "Fitness",
+  "note": "[@becky_overbeck](https://www.instagram.com/becky_overbeck/)",
+  "views": "25K",
+  "lift": "8.3x"
+ },
+ {
+  "id": "H174",
+  "line": "I timed the routine [industry] calls quick.",
+  "category": "Fitness",
+  "note": "[@quinceyblair](https://www.instagram.com/quinceyblair/)",
+  "views": "33K",
+  "lift": "7.3x"
+ },
+ {
+  "id": "H187",
+  "line": "At [age], this was my first attempt at [skill].",
+  "category": "Fitness",
+  "note": "[@jubdoesit](https://www.instagram.com/jubdoesit/)",
+  "views": "226K",
+  "lift": "7x"
+ },
+ {
+  "id": "H193",
+  "line": "Does [technique] feel awkward? Watch my hand position.",
+  "category": "Fitness",
+  "note": "[@meghancallaway](https://www.instagram.com/meghancallaway/)",
+  "views": "125K",
+  "lift": "6.7x"
+ },
+ {
+  "id": "H210",
+  "line": "Tell me you're a runner using only numbers.",
+  "category": "Fitness",
+  "note": "[@mlynn_strides](https://www.instagram.com/mlynn_strides/)",
+  "views": "106K",
+  "lift": "6x"
+ },
+ {
+  "id": "H213",
+  "line": "POV — you married someone who cleans the cleaning supplies.",
+  "category": "Fitness",
+  "note": "[@josephsubuola](https://www.instagram.com/josephsubuola/)",
+  "views": "355K",
+  "lift": "5.9x"
+ },
+ {
+  "id": "H226",
+  "line": "Here's my [duration] routine with one pair of weights.",
+  "category": "Fitness",
+  "note": "[@the_french_fit](https://www.instagram.com/the_french_fit/)",
+  "views": "796K",
+  "lift": "5.4x"
+ },
+ {
+  "id": "H004",
+  "line": "I deleted one decision from my mornings.",
+  "category": "Business",
+  "note": "[@amandasabreah](https://www.instagram.com/amandasabreah/)",
+  "views": "8.2M",
+  "lift": "193x"
+ },
+ {
+  "id": "H010",
+  "line": "Can my friends spot which recipe I changed?",
+  "category": "Business",
+  "note": "[@whosurdavid](https://www.instagram.com/whosurdavid/)",
+  "views": "3.6M",
+  "lift": "102x"
+ },
+ {
+  "id": "H032",
+  "line": "This is me managing [number] projects with one free hand.",
+  "category": "Business",
+  "note": "[@leadgenman](https://www.instagram.com/leadgenman/)",
+  "views": "625K",
+  "lift": "42x"
+ },
+ {
+  "id": "H076",
+  "line": "I lost my job [time] before [big life event].",
+  "category": "Business",
+  "note": "[@nextwavewithmike](https://www.instagram.com/nextwavewithmike/)",
+  "views": "230K",
+  "lift": "20x"
+ },
+ {
+  "id": "H089",
+  "line": "Everything was easy until we had to carry [item].",
+  "category": "Business",
+  "note": "[@whosurdavid](https://www.instagram.com/whosurdavid/)",
+  "views": "598K",
+  "lift": "17x"
+ },
+ {
+  "id": "H091",
+  "line": "Nobody warned me what comes after losing the title.",
+  "category": "Business",
+  "note": "[@nextwavewithmike](https://www.instagram.com/nextwavewithmike/)",
+  "views": "196K",
+  "lift": "17x"
+ },
+ {
+  "id": "H094",
+  "line": "I tried the cheapest habit on [person]'s routine.",
+  "category": "Business",
+  "note": "[@katiezeppieri](https://www.instagram.com/katiezeppieri/)",
+  "views": "35K",
+  "lift": "16x"
+ },
+ {
+  "id": "H120",
+  "line": "I waited [years] for these keys. Here's my first drive.",
+  "category": "Business",
+  "note": "[@lifethroughoptics_](https://www.instagram.com/lifethroughoptics_/)",
+  "views": "615K",
+  "lift": "11x"
+ },
+ {
+  "id": "H127",
+  "line": "I paused at checkout to show you what this button does.",
+  "category": "Business",
+  "note": "[@amishadaseja](https://www.instagram.com/amishadaseja/)",
+  "views": "133K",
+  "lift": "11x"
+ },
+ {
+  "id": "H143",
+  "line": "[Lean into the lens. Step back into the finished outfit.]",
+  "category": "Business",
+  "note": "[@ambernicolespriggsss](https://www.instagram.com/ambernicolespriggsss/)",
+  "views": "93K",
+  "lift": "9.6x"
+ },
+ {
+  "id": "H218",
+  "line": "What's true about [group] that you'd never guess from their job title?",
+  "category": "Business",
+  "note": "[@brookevtaylor](https://www.instagram.com/brookevtaylor/)",
+  "views": "100K",
+  "lift": "5.6x"
+ },
+ {
+  "id": "H224",
+  "line": "What exactly happens when I plug this accessory in?",
+  "category": "Business",
+  "note": "[@steven](https://www.instagram.com/steven/)",
+  "views": "9M",
+  "lift": "5.4x"
+ },
+ {
+  "id": "H228",
+  "line": "I waited until everyone went home to tell you this.",
+  "category": "Business",
+  "note": "[@jun_yuh](https://www.instagram.com/jun_yuh/)",
+  "views": "1.5M",
+  "lift": "5.4x"
+ },
+ {
+  "id": "H006",
+  "line": "Can I turn [scraps] into a gift before the kettle boils?",
+  "category": "Pets",
+  "note": "[@linda_and_ace](https://www.instagram.com/linda_and_ace/)",
+  "views": "246K",
+  "lift": "126x"
+ },
+ {
+  "id": "H068",
+  "line": "My siblings made plans. Then Mom sent one text.",
+  "category": "Pets",
+  "note": "[@oso_n_koa](https://www.instagram.com/oso_n_koa/)",
+  "views": "479K",
+  "lift": "23x"
+ },
+ {
+  "id": "H099",
+  "line": "The vet called halfway through [ordinary errand].",
+  "category": "Pets",
+  "note": "[@amir_the_vet](https://www.instagram.com/amir_the_vet/)",
+  "views": "1.3M",
+  "lift": "16x"
+ },
+ {
+  "id": "H107",
+  "line": "This was the first time [person] appeared in my camera roll.",
+  "category": "Pets",
+  "note": "[@oso_n_koa](https://www.instagram.com/oso_n_koa/)",
+  "views": "286K",
+  "lift": "14x"
+ },
+ {
+  "id": "H168",
+  "line": "If you own a [breed], you know what this stare means.",
+  "category": "Pets",
+  "note": "[@curedbyus](https://www.instagram.com/curedbyus/)",
+  "views": "188K",
+  "lift": "7.7x"
+ },
+ {
+  "id": "H175",
+  "line": "POV — my human thinks this jacket is a good idea.",
+  "category": "Pets",
+  "note": "[@curedbyus](https://www.instagram.com/curedbyus/)",
+  "views": "178K",
+  "lift": "7.3x"
+ },
+ {
+  "id": "H231",
+  "line": "A week before [holiday], an older dog arrived with [possession].",
+  "category": "Pets",
+  "note": "[@rachelishaa](https://www.instagram.com/rachelishaa/)",
+  "views": "87K",
+  "lift": "5.3x"
+ },
+ {
+  "id": "H007",
+  "line": "[Open on a crowd in costume. Reveal the one person dressed normally.]",
+  "category": "Music and art",
+  "note": "[@mellemelglover](https://www.instagram.com/mellemelglover/)",
+  "views": "795K",
+  "lift": "119x"
+ },
+ {
+  "id": "H017",
+  "line": "[Start on a held note. Pull back to reveal the venue.]",
+  "category": "Music and art",
+  "note": "[@phillphill](https://www.instagram.com/phillphill/)",
+  "views": "1.1M",
+  "lift": "71x"
+ },
+ {
+  "id": "H020",
+  "line": "[Follow one pass. Reveal who caught it.]",
+  "category": "Music and art",
+  "note": "[@kurtissofophotography](https://www.instagram.com/kurtissofophotography/)",
+  "views": "122K",
+  "lift": "66x"
+ },
+ {
+  "id": "H040",
+  "line": "[Start mid-performance. Reveal the audience on the beat.]",
+  "category": "Music and art",
+  "note": "[@officialjonb](https://www.instagram.com/officialjonb/)",
+  "views": "343K",
+  "lift": "36x"
+ },
+ {
+  "id": "H044",
+  "line": "I give up. [Person] gets to pick the next song.",
+  "category": "Music and art",
+  "note": "[@phillphill](https://www.instagram.com/phillphill/)",
+  "views": "537K",
+  "lift": "33x"
+ },
+ {
+  "id": "H050",
+  "line": "[A doodle points to the one word that changes the question.]",
+  "category": "Music and art",
+  "note": "[@lina.love_oc](https://www.instagram.com/lina.love_oc/)",
+  "views": "564K",
+  "lift": "29x"
+ },
+ {
+  "id": "H058",
+  "line": "I built the room I wanted as a kid.",
+  "category": "Music and art",
+  "note": "[@excusemyreading](https://www.instagram.com/excusemyreading/)",
+  "views": "893K",
+  "lift": "26x"
+ },
+ {
+  "id": "H059",
+  "line": "When did you first feel like a [role]?",
+  "category": "Music and art",
+  "note": "[@aichatherese](https://www.instagram.com/aichatherese/)",
+  "views": "377K",
+  "lift": "26x"
+ },
+ {
+  "id": "H069",
+  "line": "When did [genre] lose its [signature feature]?",
+  "category": "Music and art",
+  "note": "[@mellemelglover](https://www.instagram.com/mellemelglover/)",
+  "views": "147K",
+  "lift": "22x"
+ },
+ {
+  "id": "H084",
+  "line": "[Track the ball until an unexpected player enters.]",
+  "category": "Music and art",
+  "note": "[@kurtissofophotography](https://www.instagram.com/kurtissofophotography/)",
+  "views": "33K",
+  "lift": "18x"
+ },
+ {
+  "id": "H103",
+  "line": "What are the odds of running into [person] in [city]?",
+  "category": "Music and art",
+  "note": "[@esenya_miss](https://www.instagram.com/esenya_miss/)",
+  "views": "6.6M",
+  "lift": "15x"
+ },
+ {
+  "id": "H138",
+  "line": "I'd trade [luxury] for mornings like this.",
+  "category": "Music and art",
+  "note": "[@cozylllusions](https://www.instagram.com/cozylllusions/)",
+  "views": "1.7M",
+  "lift": "9.8x"
+ },
+ {
+  "id": "H144",
+  "line": "[Show the candles first. Reveal the unexpected birthday guest.]",
+  "category": "Music and art",
+  "note": "[@officialjonb](https://www.instagram.com/officialjonb/)",
+  "views": "92K",
+  "lift": "9.6x"
+ },
+ {
+  "id": "H164",
+  "line": "[Freeze the character mid-gesture. Let the caption answer.]",
+  "category": "Music and art",
+  "note": "[@lina.love_oc](https://www.instagram.com/lina.love_oc/)",
+  "views": "154K",
+  "lift": "7.9x"
+ },
+ {
+  "id": "H008",
+  "line": "Here's what survives four hours in my backpack.",
+  "category": "Health",
+  "note": "[@chasingmelons](https://www.instagram.com/chasingmelons/)",
+  "views": "1.7M",
+  "lift": "113x"
+ },
+ {
+  "id": "H014",
+  "line": "[Crack the finished dish open before showing the ingredients.]",
+  "category": "Health",
+  "note": "[@thisiowamom](https://www.instagram.com/thisiowamom/)",
+  "views": "289K",
+  "lift": "78x"
+ },
+ {
+  "id": "H018",
+  "line": "What can [expensive fix] actually change?",
+  "category": "Health",
+  "note": "[@dryasminkottait](https://www.instagram.com/dryasminkottait/)",
+  "views": "117K",
+  "lift": "71x"
+ },
+ {
+  "id": "H035",
+  "line": "I kept noticing [habit] in every family video.",
+  "category": "Health",
+  "note": "[@nurture.myo.wellness](https://www.instagram.com/nurture.myo.wellness/)",
+  "views": "387K",
+  "lift": "39x"
+ },
+ {
+  "id": "H037",
+  "line": "I miss when I needed directions to [place].",
+  "category": "Health",
+  "note": "[@maddison.palazzolo](https://www.instagram.com/maddison.palazzolo/)",
+  "views": "485K",
+  "lift": "38x"
+ },
+ {
+  "id": "H051",
+  "line": "I nearly threw away the most useful part of [item].",
+  "category": "Health",
+  "note": "[@dryasminkottait](https://www.instagram.com/dryasminkottait/)",
+  "views": "47K",
+  "lift": "29x"
+ },
+ {
+  "id": "H122",
+  "line": "I took [common belief] to a specialist. Here's what I asked.",
+  "category": "Health",
+  "note": "[@dr.norazaghi](https://www.instagram.com/dr.norazaghi/)",
+  "views": "278K",
+  "lift": "11x"
+ },
+ {
+  "id": "H129",
+  "line": "[Generation] getting ready for a big night now looks like this.",
+  "category": "Health",
+  "note": "[@thesavvyspoon](https://www.instagram.com/thesavvyspoon/)",
+  "views": "211K",
+  "lift": "11x"
+ },
+ {
+  "id": "H130",
+  "line": "[Skill] taught me how to start over in public.",
+  "category": "Health",
+  "note": "[@alessandratorresani](https://www.instagram.com/alessandratorresani/)",
+  "views": "76K",
+  "lift": "10x"
+ },
+ {
+  "id": "H145",
+  "line": "The question I wish someone had asked me before [decision].",
+  "category": "Health",
+  "note": "[@carolinecrayy](https://www.instagram.com/carolinecrayy/)",
+  "views": "355K",
+  "lift": "9.5x"
+ },
+ {
+  "id": "H170",
+  "line": "Getting dressed for [activity] deserves its own montage.",
+  "category": "Health",
+  "note": "[@alessandratorresani](https://www.instagram.com/alessandratorresani/)",
+  "views": "55K",
+  "lift": "7.5x"
+ },
+ {
+  "id": "H186",
+  "line": "I wrote down every time I lost my train of thought this week.",
+  "category": "Health",
+  "note": "[@drsarahmckay](https://www.instagram.com/drsarahmckay/)",
+  "views": "48K",
+  "lift": "7x"
+ },
+ {
+  "id": "H192",
+  "line": "[Let the kid ask the professional the first question.]",
+  "category": "Health",
+  "note": "[@baby_dds](https://www.instagram.com/baby_dds/)",
+  "views": "114K",
+  "lift": "6.7x"
+ },
+ {
+  "id": "H203",
+  "line": "[Put a sweet question over an unexpectedly clinical close-up.]",
+  "category": "Health",
+  "note": "[@redhead.rdh](https://www.instagram.com/redhead.rdh/)",
+  "views": "88K",
+  "lift": "6.2x"
+ },
+ {
+  "id": "H240",
+  "line": "As a [professional], here's the rule I'll defend every time.",
+  "category": "Health",
+  "note": "[@doctor_staci](https://www.instagram.com/doctor_staci/)",
+  "views": "61K",
+  "lift": "5.1x"
+ },
+ {
+  "id": "H015",
+  "line": "Why is there a [household object] in the parking lot?",
+  "category": "Parenting",
+  "note": "[@jordanflom](https://www.instagram.com/jordanflom/)",
+  "views": "46M",
+  "lift": "77x"
+ },
+ {
+  "id": "H023",
+  "line": "We thought [child] looked like me. Then we found this picture.",
+  "category": "Parenting",
+  "note": "[@my_lox_life](https://www.instagram.com/my_lox_life/)",
+  "views": "4.2M",
+  "lift": "61x"
+ },
+ {
+  "id": "H033",
+  "line": "I used to think rich meant [thing]. Then we had this Tuesday.",
+  "category": "Parenting",
+  "note": "[@momlifebyyessica](https://www.instagram.com/momlifebyyessica/)",
+  "views": "212K",
+  "lift": "40x"
+ },
+ {
+  "id": "H034",
+  "line": "My kid just did the exact thing I got grounded for.",
+  "category": "Parenting",
+  "note": "[@momlifebyyessica](https://www.instagram.com/momlifebyyessica/)",
+  "views": "207K",
+  "lift": "40x"
+ },
+ {
+  "id": "H036",
+  "line": "I asked a [professional] to watch our dinner routine.",
+  "category": "Parenting",
+  "note": "[@waymorethanplay](https://www.instagram.com/waymorethanplay/)",
+  "views": "563K",
+  "lift": "39x"
+ },
+ {
+  "id": "H053",
+  "line": "I found the last video of us doing [ritual].",
+  "category": "Parenting",
+  "note": "[@leslielmeans](https://www.instagram.com/leslielmeans/)",
+  "views": "210K",
+  "lift": "28x"
+ },
+ {
+  "id": "H063",
+  "line": "Every morning, [person] goes straight to this spot. Today I followed.",
+  "category": "Parenting",
+  "note": "[@jayskibbens](https://www.instagram.com/jayskibbens/)",
+  "views": "133K",
+  "lift": "25x"
+ },
+ {
+  "id": "H075",
+  "line": "Watch how a parent does this with one hand.",
+  "category": "Parenting",
+  "note": "[@thebabychick](https://www.instagram.com/thebabychick/)",
+  "views": "147K",
+  "lift": "20x"
+ },
+ {
+  "id": "H081",
+  "line": "What's one thing your industry gets paid to complicate?",
+  "category": "Parenting",
+  "note": "[@raisingboysandgirls](https://www.instagram.com/raisingboysandgirls/)",
+  "views": "266K",
+  "lift": "18x"
+ },
+ {
+  "id": "H085",
+  "line": "My [relative] turns [chore] into a game with one line.",
+  "category": "Parenting",
+  "note": "[@waymorethanplay](https://www.instagram.com/waymorethanplay/)",
+  "views": "255K",
+  "lift": "17x"
+ },
+ {
+  "id": "H113",
+  "line": "This is my mood after [minutes] away from my phone.",
+  "category": "Parenting",
+  "note": "[@torrsim](https://www.instagram.com/torrsim/)",
+  "views": "146K",
+  "lift": "12x"
+ },
+ {
+  "id": "H114",
+  "line": "I'm filming these tiny things before [milestone].",
+  "category": "Parenting",
+  "note": "[@arieljdonatell](https://www.instagram.com/arieljdonatell/)",
+  "views": "65K",
+  "lift": "12x"
+ },
+ {
+  "id": "H126",
+  "line": "How do [number] people share [small space] and still get privacy?",
+  "category": "Parenting",
+  "note": "[@alexiskristiana](https://www.instagram.com/alexiskristiana/)",
+  "views": "194K",
+  "lift": "11x"
+ },
+ {
+  "id": "H134",
+  "line": "I have [number] kids the same age. Here's rush hour.",
+  "category": "Parenting",
+  "note": "[@jordanflom](https://www.instagram.com/jordanflom/)",
+  "views": "6.1M",
+  "lift": "10x"
+ },
+ {
+  "id": "H137",
+  "line": "[Start both sides of a debate on the same word.]",
+  "category": "Parenting",
+  "note": "[@tiltparenting](https://www.instagram.com/tiltparenting/)",
+  "views": "25K",
+  "lift": "9.9x"
+ },
+ {
+  "id": "H157",
+  "line": "Give me a minute. I'm still getting used to this goodbye.",
+  "category": "Parenting",
+  "note": "[@leslielmeans](https://www.instagram.com/leslielmeans/)",
+  "views": "64K",
+  "lift": "8.6x"
+ },
+ {
+  "id": "H162",
+  "line": "Here's the photo. Now watch where I put my feet.",
+  "category": "Parenting",
+  "note": "[@momintheframeofficial](https://www.instagram.com/momintheframeofficial/)",
+  "views": "327K",
+  "lift": "8.1x"
+ },
+ {
+  "id": "H167",
+  "line": "We spent [time] getting ready for the first snow. Today's the test.",
+  "category": "Parenting",
+  "note": "[@lovemollykate](https://www.instagram.com/lovemollykate/)",
+  "views": "34K",
+  "lift": "7.8x"
+ },
+ {
+  "id": "H181",
+  "line": "[Open mid-dance. Reveal the unlikely dance floor.]",
+  "category": "Parenting",
+  "note": "[@simply2moms](https://www.instagram.com/simply2moms/)",
+  "views": "147K",
+  "lift": "7x"
+ },
+ {
+  "id": "H211",
+  "line": "They handed my kid a real [tool] at [unexpected venue].",
+  "category": "Parenting",
+  "note": "[@momscoveries](https://www.instagram.com/momscoveries/)",
+  "views": "26K",
+  "lift": "6x"
+ },
+ {
+  "id": "H212",
+  "line": "[Pause the gameplay over the exact decision being explained.]",
+  "category": "Parenting",
+  "note": "[@the.familycoach](https://www.instagram.com/the.familycoach/)",
+  "views": "94K",
+  "lift": "6x"
+ },
+ {
+  "id": "H216",
+  "line": "I brought the ingredient label to [expert] with one question.",
+  "category": "Parenting",
+  "note": "[@kids.eat.in.color](https://www.instagram.com/kids.eat.in.color/)",
+  "views": "500K",
+  "lift": "5.8x"
+ },
+ {
+  "id": "H220",
+  "line": "I waited [weeks] for this chair. Let's see who claims it.",
+  "category": "Parenting",
+  "note": "[@pineapplesinthemiddle](https://www.instagram.com/pineapplesinthemiddle/)",
+  "views": "106K",
+  "lift": "5.6x"
+ },
+ {
+  "id": "H019",
+  "line": "[Start at water level. Lift the camera to reveal the distance.]",
+  "category": "Sports",
+  "note": "[@healeywaterops](https://www.instagram.com/healeywaterops/)",
+  "views": "4.4M",
+  "lift": "67x"
+ },
+ {
+  "id": "H025",
+  "line": "Can you spot [detail] before the timer runs out?",
+  "category": "Sports",
+  "note": "[@jadedarmawangsa](https://www.instagram.com/jadedarmawangsa/)",
+  "views": "3.4M",
+  "lift": "50x"
+ },
+ {
+  "id": "H028",
+  "line": "[Open on the celebration. Cut back to the deciding second.]",
+  "category": "Sports",
+  "note": "[@dougsilvadotcom](https://www.instagram.com/dougsilvadotcom/)",
+  "views": "791K",
+  "lift": "47x"
+ },
+ {
+  "id": "H048",
+  "line": "[Open tight on the wake. Widen to show what made it.]",
+  "category": "Sports",
+  "note": "[@bengravyy](https://www.instagram.com/bengravyy/)",
+  "views": "2.9M",
+  "lift": "30x"
+ },
+ {
+  "id": "H077",
+  "line": "[Show the waiting group from above. Let the swell enter frame.]",
+  "category": "Sports",
+  "note": "[@jackakrop19](https://www.instagram.com/jackakrop19/)",
+  "views": "497K",
+  "lift": "20x"
+ },
+ {
+  "id": "H105",
+  "line": "You're looking at the moment [athlete] reached number one.",
+  "category": "Sports",
+  "note": "[@picklummolly](https://www.instagram.com/picklummolly/)",
+  "views": "1M",
+  "lift": "15x"
+ },
+ {
+  "id": "H106",
+  "line": "Guess which country has this surf spot.",
+  "category": "Sports",
+  "note": "[@leonglatzer](https://www.instagram.com/leonglatzer/)",
+  "views": "267K",
+  "lift": "15x"
+ },
+ {
+  "id": "H117",
+  "line": "Is this view worth losing two hours of sleep?",
+  "category": "Sports",
+  "note": "[@ryanlangstonluna](https://www.instagram.com/ryanlangstonluna/)",
+  "views": "113K",
+  "lift": "12x"
+ },
+ {
+  "id": "H135",
+  "line": "[Put the town name over the least expected local activity.]",
+  "category": "Sports",
+  "note": "[@cruzdinofa](https://www.instagram.com/cruzdinofa/)",
+  "views": "678K",
+  "lift": "10x"
+ },
+ {
+  "id": "H153",
+  "line": "[Hold a wide shot until the tiny surfer becomes visible.]",
+  "category": "Sports",
+  "note": "[@kassiasurf](https://www.instagram.com/kassiasurf/)",
+  "views": "133K",
+  "lift": "8.9x"
+ },
+ {
+  "id": "H165",
+  "line": "One [piece of equipment], [minutes], and a space this small.",
+  "category": "Sports",
+  "note": "[@ryanlangstonluna](https://www.instagram.com/ryanlangstonluna/)",
+  "views": "75K",
+  "lift": "7.9x"
+ },
+ {
+  "id": "H177",
+  "line": "[Start at the backswing. Reveal the target on contact.]",
+  "category": "Sports",
+  "note": "[@picklummolly](https://www.instagram.com/picklummolly/)",
+  "views": "501K",
+  "lift": "7.1x"
+ },
+ {
+  "id": "H184",
+  "line": "[Hold on still water until the first mechanical wave breaks.]",
+  "category": "Sports",
+  "note": "[@bengravyy](https://www.instagram.com/bengravyy/)",
+  "views": "662K",
+  "lift": "7x"
+ },
+ {
+  "id": "H197",
+  "line": "At [age], here's the advice I finally took seriously.",
+  "category": "Sports",
+  "note": "[@auntyskates](https://www.instagram.com/auntyskates/)",
+  "views": "56K",
+  "lift": "6.6x"
+ },
+ {
+  "id": "H201",
+  "line": "[Show several people paddling. Follow the one who turns around.]",
+  "category": "Sports",
+  "note": "[@healeywaterops](https://www.instagram.com/healeywaterops/)",
+  "views": "426K",
+  "lift": "6.4x"
+ },
+ {
+  "id": "H206",
+  "line": "[Frame the horizon until the wave hides it.]",
+  "category": "Sports",
+  "note": "[@jackakrop19](https://www.instagram.com/jackakrop19/)",
+  "views": "157K",
+  "lift": "6.2x"
+ },
+ {
+  "id": "H219",
+  "line": "[Roll identical objects toward the camera. Let one break formation.]",
+  "category": "Sports",
+  "note": "[@motivatedbymylan](https://www.instagram.com/motivatedbymylan/)",
+  "views": "1.2M",
+  "lift": "5.6x"
+ },
+ {
+  "id": "H022",
+  "line": "I gave [distraction] a week of my life last month.",
+  "category": "Education",
+  "note": "[@itsmssinnamon](https://www.instagram.com/itsmssinnamon/)",
+  "views": "3M",
+  "lift": "62x"
+ },
+ {
+  "id": "H055",
+  "line": "What would you do if [rule] disappeared tomorrow?",
+  "category": "Education",
+  "note": "[@hankgreen](https://www.instagram.com/hankgreen/)",
+  "views": "5.4M",
+  "lift": "28x"
+ },
+ {
+  "id": "H092",
+  "line": "I have [days] until finals and zero motivation. Here's my minimum.",
+  "category": "Education",
+  "note": "[@starbeanies](https://www.instagram.com/starbeanies/)",
+  "views": "210K",
+  "lift": "17x"
+ },
+ {
+  "id": "H194",
+  "line": "What does your family call this thing?",
+  "category": "Education",
+  "note": "[@englishunitetutoring](https://www.instagram.com/englishunitetutoring/)",
+  "views": "137K",
+  "lift": "6.7x"
+ },
+ {
+  "id": "H232",
+  "line": "[Hold up an empty sheet. Fold it into the answer.]",
+  "category": "Education",
+  "note": "[@itsartipatel](https://www.instagram.com/itsartipatel/)",
+  "views": "24K",
+  "lift": "5.3x"
+ },
+ {
+  "id": "H024",
+  "line": "Two seats. One appointment. Guess who got pampered.",
+  "category": "Lifestyle",
+  "note": "[@twopawsfarmhouse](https://www.instagram.com/twopawsfarmhouse/)",
+  "views": "603K",
+  "lift": "59x"
+ },
+ {
+  "id": "H027",
+  "line": "We measured [object]. We forgot the door.",
+  "category": "Lifestyle",
+  "note": "[@thepurposefulyou](https://www.instagram.com/thepurposefulyou/)",
+  "views": "983K",
+  "lift": "48x"
+ },
+ {
+  "id": "H031",
+  "line": "I asked a [specialist] to do one tiny chore.",
+  "category": "Lifestyle",
+  "note": "[@remarkableworks](https://www.instagram.com/remarkableworks/)",
+  "views": "2.5M",
+  "lift": "42x"
+ },
+ {
+  "id": "H043",
+  "line": "[Type the message. Hover over Send. Cut to the recipient.]",
+  "category": "Lifestyle",
+  "note": "[@chelsraecollins](https://www.instagram.com/chelsraecollins/)",
+  "views": "1.1M",
+  "lift": "34x"
+ },
+ {
+  "id": "H049",
+  "line": "I slept on [alternative] for a year. Here's what wore out.",
+  "category": "Lifestyle",
+  "note": "[@lifewiththepotters](https://www.instagram.com/lifewiththepotters/)",
+  "views": "81K",
+  "lift": "30x"
+ },
+ {
+  "id": "H057",
+  "line": "My “broke” friend just posted from [destination].",
+  "category": "Lifestyle",
+  "note": "[@winniethezhu](https://www.instagram.com/winniethezhu/)",
+  "views": "239K",
+  "lift": "26x"
+ },
+ {
+  "id": "H060",
+  "line": "[Slide one panel shut and let the whole space change.]",
+  "category": "Lifestyle",
+  "note": "[@gabbydolechek](https://www.instagram.com/gabbydolechek/)",
+  "views": "1M",
+  "lift": "26x"
+ },
+ {
+  "id": "H065",
+  "line": "[Hold up the thrift find. Turn over the price tag.]",
+  "category": "Lifestyle",
+  "note": "[@kenachock](https://www.instagram.com/kenachock/)",
+  "views": "100K",
+  "lift": "24x"
+ },
+ {
+  "id": "H066",
+  "line": "We took [staple] out of the bedroom. Guess what fits now.",
+  "category": "Lifestyle",
+  "note": "[@lifewiththepotters](https://www.instagram.com/lifewiththepotters/)",
+  "views": "63K",
+  "lift": "24x"
+ },
+ {
+  "id": "H072",
+  "line": "A year later, Dad still checks [object] before he sits down.",
+  "category": "Lifestyle",
+  "note": "[@thepicketfenceprojects](https://www.instagram.com/thepicketfenceprojects/)",
+  "views": "571K",
+  "lift": "22x"
+ },
+ {
+  "id": "H080",
+  "line": "I knew enough [language] to order. Then came a follow-up.",
+  "category": "Lifestyle",
+  "note": "[@classycasita](https://www.instagram.com/classycasita/)",
+  "views": "341K",
+  "lift": "19x"
+ },
+ {
+  "id": "H093",
+  "line": "[Start inside the miniature scene. Pull out to the table.]",
+  "category": "Lifestyle",
+  "note": "[@allyberrylifestyle](https://www.instagram.com/allyberrylifestyle/)",
+  "views": "171K",
+  "lift": "17x"
+ },
+ {
+  "id": "H098",
+  "line": "[Back out of a cupboard to reveal the full kitchen.]",
+  "category": "Lifestyle",
+  "note": "[@home_sweet_morris_home](https://www.instagram.com/home_sweet_morris_home/)",
+  "views": "134K",
+  "lift": "16x"
+ },
+ {
+  "id": "H118",
+  "line": "We decided to save money by doing it ourselves. Here's receipt six.",
+  "category": "Lifestyle",
+  "note": "[@eddieacostaa](https://www.instagram.com/eddieacostaa/)",
+  "views": "74K",
+  "lift": "12x"
+ },
+ {
+  "id": "H123",
+  "line": "This took all Sunday. Watch what happens when I open it.",
+  "category": "Lifestyle",
+  "note": "[@diy_likenew](https://www.instagram.com/diy_likenew/)",
+  "views": "24K",
+  "lift": "11x"
+ },
+ {
+  "id": "H128",
+  "line": "[Place two identical bottles down. Turn both labels around.]",
+  "category": "Lifestyle",
+  "note": "[@goinggreenmedia](https://www.instagram.com/goinggreenmedia/)",
+  "views": "3.4M",
+  "lift": "11x"
+ },
+ {
+  "id": "H131",
+  "line": "One shelf gave me my desk back.",
+  "category": "Lifestyle",
+  "note": "[@cozy.renter](https://www.instagram.com/cozy.renter/)",
+  "views": "1.1M",
+  "lift": "10x"
+ },
+ {
+  "id": "H140",
+  "line": "Step inside [area] square feet shared by [number] people.",
+  "category": "Lifestyle",
+  "note": "[@thepicketfenceprojects](https://www.instagram.com/thepicketfenceprojects/)",
+  "views": "254K",
+  "lift": "9.7x"
+ },
+ {
+  "id": "H148",
+  "line": "I was scared to change [feature]. Here's the first look.",
+  "category": "Lifestyle",
+  "note": "[@kenzwiththegirls](https://www.instagram.com/kenzwiththegirls/)",
+  "views": "55K",
+  "lift": "9.1x"
+ },
+ {
+  "id": "H155",
+  "line": "We're [ages] now. Here's the same pose from [year].",
+  "category": "Lifestyle",
+  "note": "[@briannamadia](https://www.instagram.com/briannamadia/)",
+  "views": "962K",
+  "lift": "8.6x"
+ },
+ {
+  "id": "H159",
+  "line": "[Exit through the front door with an unexplained prop.]",
+  "category": "Lifestyle",
+  "note": "[@home_sweet_morris_home](https://www.instagram.com/home_sweet_morris_home/)",
+  "views": "71K",
+  "lift": "8.5x"
+ },
+ {
+  "id": "H163",
+  "line": "My entire holiday setup fits in [container].",
+  "category": "Lifestyle",
+  "note": "[@anne.varache](https://www.instagram.com/anne.varache/)",
+  "views": "74K",
+  "lift": "8x"
+ },
+ {
+  "id": "H169",
+  "line": "Three stops on one street, all within [budget].",
+  "category": "Lifestyle",
+  "note": "[@winniethezhu](https://www.instagram.com/winniethezhu/)",
+  "views": "70K",
+  "lift": "7.6x"
+ },
+ {
+  "id": "H172",
+  "line": "I changed one thing above the window. Same room, same light.",
+  "category": "Lifestyle",
+  "note": "[@eddieacostaa](https://www.instagram.com/eddieacostaa/)",
+  "views": "48K",
+  "lift": "7.4x"
+ },
+ {
+  "id": "H178",
+  "line": "[Rotate a familiar object to expose the hidden setup.]",
+  "category": "Lifestyle",
+  "note": "[@cozy.renter](https://www.instagram.com/cozy.renter/)",
+  "views": "763K",
+  "lift": "7.1x"
+ },
+ {
+  "id": "H183",
+  "line": "I asked the first person outside [venue] what they spent.",
+  "category": "Lifestyle",
+  "note": "[@sambentley](https://www.instagram.com/sambentley/)",
+  "views": "2.7M",
+  "lift": "7x"
+ },
+ {
+  "id": "H185",
+  "line": "I matched every finish in [room] except one. Can you spot it?",
+  "category": "Lifestyle",
+  "note": "[@diy_likenew](https://www.instagram.com/diy_likenew/)",
+  "views": "16K",
+  "lift": "7x"
+ },
+ {
+  "id": "H196",
+  "line": "I need a second opinion on what just happened.",
+  "category": "Lifestyle",
+  "note": "[@jessicastocker_](https://www.instagram.com/jessicastocker_/)",
+  "views": "367K",
+  "lift": "6.7x"
+ },
+ {
+  "id": "H207",
+  "line": "I'd repeat [entire trip] for these ten seconds.",
+  "category": "Lifestyle",
+  "note": "[@twopawsfarmhouse](https://www.instagram.com/twopawsfarmhouse/)",
+  "views": "63K",
+  "lift": "6.1x"
+ },
+ {
+  "id": "H221",
+  "line": "I made every decoration from one trip to [shop].",
+  "category": "Lifestyle",
+  "note": "[@thepurposefulyou](https://www.instagram.com/thepurposefulyou/)",
+  "views": "115K",
+  "lift": "5.6x"
+ },
+ {
+  "id": "H227",
+  "line": "Same counter, fifteen minutes apart. What happened here?",
+  "category": "Lifestyle",
+  "note": "[@anne.varache](https://www.instagram.com/anne.varache/)",
+  "views": "50K",
+  "lift": "5.4x"
+ },
+ {
+  "id": "H230",
+  "line": "I set a 5 a.m. alarm for this. Here's what the sky gave me.",
+  "category": "Lifestyle",
+  "note": "[@readbysophie_](https://www.instagram.com/readbysophie_/)",
+  "views": "113K",
+  "lift": "5.3x"
+ },
+ {
+  "id": "H235",
+  "line": "Three ugly things I keep because they still work.",
+  "category": "Lifestyle",
+  "note": "[@lifebeforeplastic_](https://www.instagram.com/lifebeforeplastic_/)",
+  "views": "34K",
+  "lift": "5.2x"
+ },
+ {
+  "id": "H236",
+  "line": "My favorite part of a party is [quiet ritual].",
+  "category": "Lifestyle",
+  "note": "[@amy.nataliee](https://www.instagram.com/amy.nataliee/)",
+  "views": "94K",
+  "lift": "5.2x"
+ },
+ {
+  "id": "H026",
+  "line": "Every [community] has someone who does this.",
+  "category": "Other",
+  "note": "[@ajmafokate](https://www.instagram.com/ajmafokate/)",
+  "views": "161K",
+  "lift": "48x"
+ },
+ {
+  "id": "H136",
+  "line": "[Match an old outfit to an old photo, then step out of pose.]",
+  "category": "Other",
+  "note": "[@ajmafokate](https://www.instagram.com/ajmafokate/)",
+  "views": "33K",
+  "lift": "9.9x"
+ },
+ {
+  "id": "H152",
+  "line": "Before you take [route], look at the exit we missed.",
+  "category": "Other",
+  "note": "[@ginamaravillatv](https://www.instagram.com/ginamaravillatv/)",
+  "views": "39K",
+  "lift": "8.9x"
+ },
+ {
+  "id": "H038",
+  "line": "Three numbers decide whether I say yes to [purchase].",
+  "category": "Money",
+  "note": "[@vincentchanco](https://www.instagram.com/vincentchanco/)",
+  "views": "156K",
+  "lift": "37x"
+ },
+ {
+  "id": "H042",
+  "line": "Everyone's asleep. Time to unpack [surprise].",
+  "category": "Money",
+  "note": "[@heyrachelcoons](https://www.instagram.com/heyrachelcoons/)",
+  "views": "217K",
+  "lift": "34x"
+ },
+ {
+  "id": "H095",
+  "line": "I've covered [sale] for [years]. Here's what I'm skipping.",
+  "category": "Money",
+  "note": "[@heyrachelcoons](https://www.instagram.com/heyrachelcoons/)",
+  "views": "105K",
+  "lift": "16x"
+ },
+ {
+  "id": "H139",
+  "line": "I put everything I used this week in one pile.",
+  "category": "Money",
+  "note": "[@clobaremoneycoach](https://www.instagram.com/clobaremoneycoach/)",
+  "views": "120K",
+  "lift": "9.7x"
+ },
+ {
+  "id": "H147",
+  "line": "I got married this year. My friends still ask about [other win].",
+  "category": "Money",
+  "note": "[@clobaremoneycoach](https://www.instagram.com/clobaremoneycoach/)",
+  "views": "114K",
+  "lift": "9.3x"
+ },
+ {
+  "id": "H041",
+  "line": "What's the one question nobody asked you tonight?",
+  "category": "Comedy",
+  "note": "[@madisontevlin](https://www.instagram.com/madisontevlin/)",
+  "views": "1.1M",
+  "lift": "35x"
+ },
+ {
+  "id": "H124",
+  "line": "At [time], I heard something moving in [room].",
+  "category": "Comedy",
+  "note": "[@uncle_dijon](https://www.instagram.com/uncle_dijon/)",
+  "views": "5M",
+  "lift": "11x"
+ },
+ {
+  "id": "H160",
+  "line": "Take this trip with the friend who always says “someday.”",
+  "category": "Comedy",
+  "note": "[@tarini_shah](https://www.instagram.com/tarini_shah/)",
+  "views": "3.4M",
+  "lift": "8.5x"
+ },
+ {
+  "id": "H171",
+  "line": "I went for [headline act]. I left talking about [small detail].",
+  "category": "Comedy",
+  "note": "[@faye_brookes](https://www.instagram.com/faye_brookes/)",
+  "views": "35K",
+  "lift": "7.5x"
+ },
+ {
+  "id": "H176",
+  "line": "Someone at [place] complimented my [detail]. I'm still smiling.",
+  "category": "Comedy",
+  "note": "[@corporatenatalie](https://www.instagram.com/corporatenatalie/)",
+  "views": "3.6M",
+  "lift": "7.2x"
+ },
+ {
+  "id": "H188",
+  "line": "That's a regular-sized [object]. Now look at the scale.",
+  "category": "Comedy",
+  "note": "[@uncle_dijon](https://www.instagram.com/uncle_dijon/)",
+  "views": "3.1M",
+  "lift": "6.9x"
+ },
+ {
+  "id": "H202",
+  "line": "I graduated today. Here's what I nearly quit over.",
+  "category": "Comedy",
+  "note": "[@makaylalysiak](https://www.instagram.com/makaylalysiak/)",
+  "views": "1.6M",
+  "lift": "6.3x"
+ },
+ {
+  "id": "H209",
+  "line": "[Walk toward the lens. Match the step across three locations.]",
+  "category": "Comedy",
+  "note": "[@mckennagraceful](https://www.instagram.com/mckennagraceful/)",
+  "views": "33M",
+  "lift": "6x"
+ },
+ {
+  "id": "H234",
+  "line": "[Two people strain to lift a box. Reveal what's inside.]",
+  "category": "Comedy",
+  "note": "[@tommabe](https://www.instagram.com/tommabe/)",
+  "views": "14K",
+  "lift": "5.2x"
+ },
+ {
+  "id": "H237",
+  "line": "At [time] every day, my kitchen turns into [scene].",
+  "category": "Comedy",
+  "note": "[@_brittany_depalma_](https://www.instagram.com/_brittany_depalma_/)",
+  "views": "619K",
+  "lift": "5.2x"
+ },
+ {
+  "id": "H052",
+  "line": "The walk from my room to breakfast looks like this.",
+  "category": "Food",
+  "note": "[@mandadamico](https://www.instagram.com/mandadamico/)",
+  "views": "292K",
+  "lift": "28x"
+ },
+ {
+  "id": "H096",
+  "line": "How much [ingredient] actually fits in that scoop?",
+  "category": "Food",
+  "note": "[@researcher_mumma](https://www.instagram.com/researcher_mumma/)",
+  "views": "106K",
+  "lift": "16x"
+ },
+ {
+  "id": "H104",
+  "line": "[Open the jar. Show the layers from underneath.]",
+  "category": "Food",
+  "note": "[@marina_annen](https://www.instagram.com/marina_annen/)",
+  "views": "282K",
+  "lift": "15x"
+ },
+ {
+  "id": "H158",
+  "line": "[Peel one ingredient in a single uninterrupted strip.]",
+  "category": "Food",
+  "note": "[@madeleineolivia](https://www.instagram.com/madeleineolivia/)",
+  "views": "579K",
+  "lift": "8.6x"
+ },
+ {
+  "id": "H179",
+  "line": "[Cut the fruit once. Hold on the unusual cross section.]",
+  "category": "Food",
+  "note": "[@girlfromcalifornia](https://www.instagram.com/girlfromcalifornia/)",
+  "views": "118K",
+  "lift": "7.1x"
+ },
+ {
+  "id": "H189",
+  "line": "[Place an ingredient on a map. Trace its journey to the plate.]",
+  "category": "Food",
+  "note": "[@forkranger](https://www.instagram.com/forkranger/)",
+  "views": "315K",
+  "lift": "6.8x"
+ },
+ {
+  "id": "H199",
+  "line": "My only requirement for a night out is [absurd condition].",
+  "category": "Food",
+  "note": "[@mandadamico](https://www.instagram.com/mandadamico/)",
+  "views": "68K",
+  "lift": "6.5x"
+ },
+ {
+  "id": "H204",
+  "line": "[Use two household props to explain a global trade route.]",
+  "category": "Food",
+  "note": "[@forkranger](https://www.instagram.com/forkranger/)",
+  "views": "287K",
+  "lift": "6.2x"
+ },
+ {
+  "id": "H215",
+  "line": "The smallest part of our bedtime routine takes [seconds].",
+  "category": "Food",
+  "note": "[@researcher_mumma](https://www.instagram.com/researcher_mumma/)",
+  "views": "38K",
+  "lift": "5.9x"
+ },
+ {
+  "id": "H071",
+  "line": "I traced every part of [device] back to its maker.",
+  "category": "Tech and AI",
+  "note": "[@genzbestie](https://www.instagram.com/genzbestie/)",
+  "views": "1.9M",
+  "lift": "22x"
+ },
+ {
+  "id": "H082",
+  "line": "Can I build [pricey tool] from parts you can actually buy?",
+  "category": "Tech and AI",
+  "note": "[@byjackprice](https://www.instagram.com/byjackprice/)",
+  "views": "258K",
+  "lift": "18x"
+ },
+ {
+  "id": "H087",
+  "line": "I made a morning paper that only covers [interest].",
+  "category": "Tech and AI",
+  "note": "[@genzbestie](https://www.instagram.com/genzbestie/)",
+  "views": "1.5M",
+  "lift": "17x"
+ },
+ {
+  "id": "H097",
+  "line": "POV — your date just opened a pitch deck.",
+  "category": "Tech and AI",
+  "note": "[@maggieindata](https://www.instagram.com/maggieindata/)",
+  "views": "63K",
+  "lift": "16x"
+ },
+ {
+  "id": "H121",
+  "line": "My dad's [device] just answered a question I didn't ask.",
+  "category": "Tech and AI",
+  "note": "[@maggieindata](https://www.instagram.com/maggieindata/)",
+  "views": "45K",
+  "lift": "11x"
+ },
+ {
+  "id": "H133",
+  "line": "Which of these [products] would you keep if prices were hidden?",
+  "category": "Tech and AI",
+  "note": "[@jennybdoll](https://www.instagram.com/jennybdoll/)",
+  "views": "851K",
+  "lift": "10x"
+ },
+ {
+  "id": "H150",
+  "line": "[Show the prototype doing its trick before showing the wiring.]",
+  "category": "Tech and AI",
+  "note": "[@1nska](https://www.instagram.com/1nska/)",
+  "views": "323K",
+  "lift": "8.9x"
+ },
+ {
+  "id": "H182",
+  "line": "Which book actually helped me do [job] on Monday?",
+  "category": "Tech and AI",
+  "note": "[@sdw.online](https://www.instagram.com/sdw.online/)",
+  "views": "17K",
+  "lift": "7x"
+ },
+ {
+  "id": "H083",
+  "line": "I've never hit the jackpot, but I did hear [good news].",
+  "category": "Beauty and fashion",
+  "note": "[@kay_caputo](https://www.instagram.com/kay_caputo/)",
+  "views": "258K",
+  "lift": "18x"
+ },
+ {
+  "id": "H116",
+  "line": "The kids asked for movie night. We hadn't unpacked a thing.",
+  "category": "Beauty and fashion",
+  "note": "[@daniaustin](https://www.instagram.com/daniaustin/)",
+  "views": "7.4M",
+  "lift": "12x"
+ },
+ {
+  "id": "H166",
+  "line": "I love having friends who treat [ordinary errand] like an event.",
+  "category": "Beauty and fashion",
+  "note": "[@breannaquan.xo](https://www.instagram.com/breannaquan.xo/)",
+  "views": "2.1M",
+  "lift": "7.8x"
+ },
+ {
+  "id": "H208",
+  "line": "[Start as two strangers stop. Reveal what they have in common.]",
+  "category": "Beauty and fashion",
+  "note": "[@chrisellelim](https://www.instagram.com/chrisellelim/)",
+  "views": "272K",
+  "lift": "6.1x"
+ },
+ {
+  "id": "H090",
+  "line": "[Show a single underlined sentence. Cut to the reader's reaction.]",
+  "category": "Self-growth",
+  "note": "[@loanwdlg](https://www.instagram.com/loanwdlg/)",
+  "views": "313K",
+  "lift": "17x"
+ },
+ {
+  "id": "H102",
+  "line": "[Let a shadow turn the page before the reader appears.]",
+  "category": "Self-growth",
+  "note": "[@loanwdlg](https://www.instagram.com/loanwdlg/)",
+  "views": "284K",
+  "lift": "15x"
+ },
+ {
+  "id": "H149",
+  "line": "Ask two siblings about the same holiday and listen closely.",
+  "category": "Self-growth",
+  "note": "[@melrobbins](https://www.instagram.com/melrobbins/)",
+  "views": "12M",
+  "lift": "9x"
+ },
+ {
+  "id": "H190",
+  "line": "Day [number]. I made [amount] on the booking. Then I opened the door.",
+  "category": "Self-growth",
+  "note": "[@chrischooseslife](https://www.instagram.com/chrischooseslife/)",
+  "views": "108K",
+  "lift": "6.8x"
+ },
+ {
+  "id": "H200",
+  "line": "How did you know you were ready for [commitment]?",
+  "category": "Self-growth",
+  "note": "[@yung_pueblo](https://www.instagram.com/yung_pueblo/)",
+  "views": "367K",
+  "lift": "6.5x"
+ },
+ {
+  "id": "H214",
+  "line": "[Match a parent and child's smiles across two generations.]",
+  "category": "Self-growth",
+  "note": "[@carlabonner3](https://www.instagram.com/carlabonner3/)",
+  "views": "61K",
+  "lift": "5.9x"
+ },
+ {
+  "id": "H238",
+  "line": "How do you ask someone to hang out after graduation?",
+  "category": "Self-growth",
+  "note": "[@nicholasjohn__](https://www.instagram.com/nicholasjohn__/)",
+  "views": "602K",
+  "lift": "5.2x"
+ }
+];
+const el=id=>document.getElementById(id);
+const bookmark='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 21V4Q5 2 7 2H17Q19 2 19 4V21L12 16Z"/></svg>';
+const colors={'Daily diary':'#ffe7ce','Progress update':'#e3e1ff','Next episode':'#ffdce7','Beginner lesson':'#d9ecff','Story':'#e7e1ff','Visual':'#ffe2cb','Question':'#dff0c9','How-to':'#f9ecc0','Statement':'#deebff'};
+const featured=['Y01','H021','H030','Y11','H047','H004','Y08','H062','H025'];
+for(const h of hooks){
+ const visual=/^\[[^\]]+\]$/.test(h.line);
+ h.style=h.kind||(visual?'Visual':h.line.includes('?')?'Question':/^(how |here|watch |save |three |first winter|explain )/i.test(h.line)?'How-to':/\b(i|my|we|our|me|us)\b/i.test(h.line)?'Story':'Statement');
+ h.format=visual?'Shot direction':h.line.includes('[')?'Fill in the blanks':'Ready to say';
+ h.rank=h.kind?Number(h.id.slice(1)) + (Number(h.id.slice(1))-1)%6*5:featured.includes(h.id)?featured.indexOf(h.id):100+Number(h.id.slice(1));
+}
+hooks.sort((a,b)=>a.rank-b.rank);
+function refresh(){
+ el("topic").length=1;
+ el("style").length=1;
+ const pool=hooks.filter(inCollection);
+ for(const type of new Set(pool.map(h=>h.style)))el("style").add(new Option(type,type));
+ for(const name of [...new Set(pool.map(h=>h.category))].sort())el('topic').add(new Option(name,name));
+ }
+function inCollection(h){
+ return el('collection').value==='all'||(el('collection').value==='iron'?!!h.kind:!h.kind);
+}
+refresh();
+let saved={},onlySaved=false,limit=18,matches=[],current;
+try{saved=JSON.parse(localStorage.hookbook||'{}')}catch{}
+function persist(){
+ try{localStorage.hookbook=JSON.stringify(saved)}catch{alert('Saved for this session only. Browser storage is unavailable.')}
+ render();
+}
+function edit(h){
+ current=h;
+ el('draft').value=saved[h.id]||h.line;
+ el('copy').textContent='Copy hook';
+ el('saveDraft').textContent='Save draft';
+ el('info').textContent=h.kind?'Film idea · '+h.note:h.views?'Reference '+h.id+' · '+h.note.split(']')[0].slice(1)+' · '+h.views+' views · '+h.lift+' usual views':h.note;
+ el('editor').showModal();
+}
+function views(h){
+ return parseFloat(h.views||0)*({M:1e6,K:1e3,B:1e9}[h.views?.at(-1)]||1);
+}
+function render(){
+ const terms=el('search').value.toLowerCase().trim().split(/\s+/);
+ const format=el('format').value;
+ matches=hooks.filter(h=>{
+  if(!inCollection(h))return false;
+  if(onlySaved&&!saved[h.id])return false;
+  if(el('topic').value&&h.category!==el('topic').value)return false;
+  if(el('style').value&&h.style!==el('style').value)return false;
+  if(format==='Series starters'?!h.id.startsWith('Y'):format&&format!==h.format)return false;
+  const text=[h.id,h.line,h.category,h.style,h.note,saved[h.id]].join(' ').toLowerCase();
+  return terms.every(t=>text.includes(t));
+ });
+ const sort=el('sort').selectedIndex;
+ if(sort===1)matches.sort((a,b)=>a.line.length-b.line.length);
+ if(sort===2)matches.sort((a,b)=>views(b)-views(a));
+ if(sort===3)matches.sort((a,b)=>parseFloat(b.lift||0)-parseFloat(a.lift||0));
+ el('count').textContent=matches.length+(matches.length===1?' hook':' hooks');
+ el('tip').textContent=el('collection').value==='iron'?'Choose a training topic and an episode style.':'Choose a niche and an opening style.';
+ el('saved').textContent='Saved '+Object.keys(saved).length;
+ el('saved').classList.toggle('active',onlySaved);
+ el('all').classList.toggle('active',!onlySaved);
+ const ironOnly=el('collection').value==='iron';
+ el('format').options[4].hidden=ironOnly;
+ el('sort').options[2].hidden=ironOnly;
+ el('sort').options[3].hidden=ironOnly;
+ el('more').hidden=matches.length<=limit;
+ el('random').disabled=!matches.length;
+ el('grid').textContent=matches.length?'':onlySaved&&!Object.keys(saved).length?'Bookmark a hook to save it here.':'No matches. Try a shorter search or reset the filters.';
+ for(const h of matches.slice(0,limit)){
+  const card=document.createElement('article');
+  card.innerHTML='<div class="row"><div><span class="tag"></span> &nbsp; <small></small></div><button class="icon">'+bookmark+'</button></div><button class="line"></button><footer><span></span><button>Customize ↗</button></footer>';
+  const tag=card.querySelector('.tag');
+  tag.textContent=h.style;
+  tag.style.background=colors[h.style];
+  card.querySelector('small').textContent=h.category;
+  const star=card.querySelector('.icon');
+  star.setAttribute('aria-label',(saved[h.id]?'Remove ':'Bookmark ')+h.id);
+  if(saved[h.id])star.firstChild.style.fill='#20221e';
+  star.onclick=()=>{if(saved[h.id])delete saved[h.id];else saved[h.id]=h.line;persist()};
+  card.querySelector('.line').textContent=saved[h.id]||h.line;
+  card.querySelector('footer span').textContent=h.views?'Ref. '+h.views+' views · '+h.lift:h.kind?'Shot idea included':'Series starter';
+  card.querySelector('.line').onclick=card.querySelector('footer button').onclick=()=>edit(h);
+  el('grid').append(card);
+ }
+}
+function reset(){
+ for(const id of ['topic','format','style','sort'])el(id).selectedIndex=0;
+ el('search').value='';
+ limit=18;
+ render();
+}
+el('collection').onchange=()=>{refresh();reset()};
+el('saved').onclick=()=>{onlySaved=true;el('collection').value='all';refresh();reset()};
+el('all').onclick=()=>{onlySaved=false;reset()};
+el('clear').onclick=reset;
+el('more').onclick=()=>{limit+=18;render()};
+el('random').onclick=()=>edit(matches[Math.floor(Math.random()*matches.length)]);
+el('close').onclick=()=>el('editor').close();
+el('saveDraft').onclick=()=>{
+ if(!el('draft').value.trim())return;
+ saved[current.id]=el('draft').value.trim();
+ persist();
+ el('saveDraft').textContent='Saved ✓';
+};
+el('draft').oninput=()=>{el('saveDraft').textContent='Save draft';el('copy').textContent='Copy hook'};
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(el('draft').value);el('copy').textContent='Copied ✓'}
+ catch{el('draft').select();el('copy').textContent=document.execCommand('copy')?'Copied ✓':'Select and copy'}
+};
+for(const id of ['topic','format','style','search','sort'])el(id).oninput=()=>{limit=18;render()};
+render();
+</script></html>
+
