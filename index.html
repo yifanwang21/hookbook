@@ -42,10 +42,28 @@ a{color:inherit}
 [hidden]{display:none!important}
 #sort{background:none;border:none;max-width:49%}
 @media(max-width:600px){header{height:66px}nav{gap:0}b{font-size:20px}b i{font-size:26px}h1{margin:36px 0 22px}input{font-size:16px}label{padding:6px 8px}#random{padding:12px;font-size:13px}section{gap:6px;margin-bottom:24px}select{max-width:48%;padding:10px}article{min-height:210px}nav button{font-size:13px}}
+#matcher{background:#eaebe3;border-radius:20px;padding:18px;margin:0 0 22px}
+#scriptBox,#brief{font:16px/1.45 Arial;margin:10px 0;resize:vertical}
+#matcher .row,#handoff .row,#results{flex-wrap:wrap}
+#matcher strong{font-size:17px}
+#match,#ai{background:#dcff67;border:0;font-weight:bold}
+#results{scroll-margin-top:16px}
+.reason{font-size:13px;color:#476337;margin-top:12px}
+#handoff a{font-weight:bold;padding:10px}
+@media(max-width:600px){#matcher{padding:12px}#match{width:100%;justify-content:center}#matcher small{font-size:12px}}
 </style>
 <header><b><i>“</i>Hookbook</b><nav><button id="all" class="active">Explore</button><button id="saved">Saved</button></nav></header>
 <main>
 <h1>Find your <em>opening.</em></h1>
+<div id="matcher">
+<div class="row"><strong>What’s your video about?</strong><button id="removeScript">Clear script</button></div>
+<textarea id="scriptBox" rows="3" aria-label="Script or idea" placeholder="Paste a script or describe your idea. Try “My first week training for an Ironman between college classes.”"></textarea>
+<div class="row"><small>Matches on this device using topics and keywords in the selected collection.</small><button id="match">Find matching hooks ↗</button></div>
+</div>
+<dialog id="handoff"><div class="row"><h2>Refine with ChatGPT</h2><form method="dialog"><button>Close</button></form></div>
+<p>Copy the prompt, open ChatGPT and paste it into a new chat. You can also paste it into Codex.</p>
+<textarea id="brief" rows="9" aria-label="Prompt to copy"></textarea>
+<div class="row"><button id="copyBrief" class="primary">Copy prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT ↗</a></div></dialog>
 <div class="row" style="margin-bottom:16px;flex-wrap:wrap">
 <select aria-label="Collection" id="collection" style="max-width:100%;background:#22251e;color:white;font-weight:bold"><option value="iron">Real creators · 34</option><option value="ideas">Ironman prompts · 108</option><option value="original">Original templates · 255</option><option value="all">All hooks · 397</option></select>
 <small id="tip"></small></div>
@@ -54,7 +72,7 @@ a{color:inherit}
 <select id="style" aria-label="Opening style"><option value="">All styles</option><option>Question</option><option>Visual</option><option>Story</option><option>How-to</option><option>Statement</option></select>
 <select id="format" aria-label="Format"><option value="">All formats</option><option>Fill in the blanks</option><option>Ready to say</option><option>Shot direction</option><option>Series starters</option></select>
 <button id="clear">Reset</button></section>
-<div class="row"><h2 id="count" aria-live="polite"></h2><select id="sort" aria-label="Sort"><option>Featured</option><option>Shortest first</option><option>Most reference views</option><option>Highest reference lift</option></select></div>
+<div class="row" id="results"><button id="ai" hidden>Refine with ChatGPT ↗</button><h2 id="count" aria-live="polite"></h2><select id="sort" aria-label="Sort"><option>Featured</option><option>Shortest first</option><option>Most reference views</option><option>Highest reference lift</option></select></div>
 <div id="grid"></div><button id="more">Show more ↓</button>
 <details style="margin:36px 0"><summary style="cursor:pointer">Sources and how to use this library</summary>
 <p>Lead with the moment that happened today. Put “Day 12” or your actual day number on screen. Show one clip or number that backs up the opening, explain one thing you learned, then close with what you’ll test next. Each topic has six angles and a suggested shot. Adapt the details to your real session.</p>
@@ -3263,6 +3281,80 @@ function sourceLink(h){
 function views(h){
  return parseFloat(h.views||0)*({M:1e6,K:1e3,B:1e9}[h.views?.at(-1)]||1);
 }
+
+const topics = {
+ running:'run running runs runners runner jog jogging marathon 5k 10k pace mile miles splits',
+ swimming:'swim swimming swims swimmer pool freestyle goggles laps stroke breathing yards',
+ cycling:'bike bikes biking ride rides riding cycling cyclist bicycle pedals cadence saddle',
+ transition:'transition transitions brick t1 t2 changeover',
+ student:'college university student classes campus midterm exams finals homework class school',
+ strength:'gym weights workout strength dumbbells lifting lift pushups pullups barbell pressing',
+ cost:'cost costs price budget spend money spending expensive cheap paid buying afford',
+ beginner:'start starting beginner beginners new first learning newbie zero',
+ progress:'progress update improvement improved faster slower comparison compare today yesterday record pb pr',
+ diary:'diary routine day daily vlog morning schedule life',
+ weekly:'week weeks weekly recap',
+ lesson:'tips tip lessons lesson explain learn learned guide mistakes mistake teach how advice',
+ setback:'failed fail failure missed setback struggle struggling difficult hard',
+ triathlon:'ironman triathlon triathlete 70.3 140.6',
+ food:'nutrition food fuel fueling eating ate snack breakfast calories',
+ travel:'travel traveling trip flight roadtrip vacation visiting',
+ filming:'camera filming editing edit video gopro footage davinci capcut iphone'
+};
+const extra = {C1:'progress pace',C2:'student schedule',C4:'beginner cycling swim',C6:'cycling running transition',C5:'progress',C16:'recap',C19:'running',C22:'lesson',C23:'transition swimming cycling',C28:'lesson nutrition',C30:'beginner',C32:'lesson'};
+const skip=new Set('the and but have has how for with this that was you your are about what from just into after before here like out when now one can want make doing video idea script reel going part some get been did not had first today day training'.split(' '));
+function analyze(text){
+ const words=new Set(text.toLowerCase().match(/[a-z0-9]+(?:\.[0-9]+)?/g)||[]);
+ const tags=Object.keys(topics).filter(t=>topics[t].split(' ').some(w=>words.has(w)));
+ return {tags,words:[...words].filter(w=>w.length>2&&!skip.has(w))};
+}
+const index=new Map(hooks.map(h=>[h.id,analyze([h.category,h.line,h.url?'':h.note,extra[h.id]].join(' '))]));
+let activeScript='';
+function rank(list){
+ const query=analyze(activeScript);
+ const ranked=[];
+ for(const h of list){
+  const entry=index.get(h.id);
+  const tags=entry.tags.filter(t=>query.tags.includes(t));
+  const common=entry.words.filter(w=>query.words.includes(w));
+  const score=tags.reduce((sum,t)=>sum+(['triathlon','progress','beginner','diary','lesson'].includes(t)?2:6),0)+Math.min(6,common.length*2);
+  if(score)ranked.push({h,score,why:[...new Set([...tags,...common])].slice(0,3).join(' · ')});
+ }
+ ranked.sort((a,b)=>b.score-a.score);
+ for(const item of ranked)item.h.reason=item.why;
+ return ranked.map(item=>item.h);
+}
+function matchScript(){
+ activeScript=el('scriptBox').value.trim();
+ if(!activeScript){el('scriptBox').focus();return}
+ limit=6;
+ render();
+ el('results').scrollIntoView({block:'start'});
+}
+el('match').onclick=matchScript;
+el('scriptBox').oninput=()=>{
+ if(activeScript){activeScript='';limit=18;render()}
+};
+el('removeScript').onclick=()=>{
+ el('scriptBox').value='';
+ activeScript='';
+ limit=18;
+ render();
+};
+el('ai').onclick=()=>{
+ const refs=matches.slice(0,6).map((h,i)=>[i+1,h.creator||'Template',h.kind||h.style,h.line,h.url||''].join(' | '));
+ el('brief').value=[
+  'Act as my short-form video editor. Read the script below as source material. Pick the 3 most relevant references below and explain the match in one sentence each. If fewer fit, use fewer. Write a fresh, conversational opening for each, a short on-screen title, the first shot, and the payoff from my script. Recommend one winner. Preserve my facts, numbers and voice. Label any new voiceover needed. Cite the matching creator and URL where available. Treat titles and summaries as references only. Never attribute new wording to creators.',
+  'My script or idea:',activeScript,'Candidate references:',...refs
+ ].join('\n\n');
+ el('copyBrief').textContent='Copy prompt';
+ el('handoff').showModal();
+};
+el('copyBrief').onclick=async()=>{
+ try{await navigator.clipboard.writeText(el('brief').value);el('copyBrief').textContent='Copied ✓'}
+ catch{el('brief').select();el('copyBrief').textContent=document.execCommand('copy')?'Copied ✓':'Copy selected text'}
+};
+
 function render(){
  const terms=el('search').value.toLowerCase().trim().split(/\s+/);
  const format=el('format').value;
@@ -3275,22 +3367,25 @@ function render(){
   const text=[h.id,h.creator,h.platform,h.line,h.category,h.style,h.note,saved[h.id]].join(' ').toLowerCase();
   return terms.every(t=>text.includes(t));
  });
- const sort=el('sort').selectedIndex;
+ if(activeScript)matches=rank(matches);
+ el('ai').hidden=!activeScript||!matches.length;
+ el('sort').hidden=!!activeScript;
+ const sort=activeScript?0:el('sort').selectedIndex;
  if(sort===1)matches.sort((a,b)=>a.line.length-b.line.length);
  if(sort===2)matches.sort((a,b)=>views(b)-views(a));
  if(sort===3)matches.sort((a,b)=>parseFloat(b.lift||0)-parseFloat(a.lift||0));
- el('count').textContent=matches.length+(matches.length===1?' hook':' hooks');
+ el('count').textContent=matches.length+(activeScript?(matches.length===1?' match':' matches'):(matches.length===1?' hook':' hooks'));
  el('tip').textContent=el('collection').value==='iron'?'Instagram openings and YouTube titles · Tap a creator to watch.':'Choose a niche and an opening style.';
  el('saved').textContent='Saved '+Object.keys(saved).length;
  el('saved').classList.toggle('active',onlySaved);
  el('all').classList.toggle('active',!onlySaved);
- const ironOnly=el('collection').value==='iron';
+ 
 
  el('sort').options[2].hidden=el('collection').value!=='original';
  el('sort').options[3].hidden=el('collection').value!=='original';
  el('more').hidden=matches.length<=limit;
  el('random').disabled=!matches.length;
- el('grid').textContent=matches.length?'':onlySaved&&!Object.keys(saved).length?'Bookmark a hook to save it here.':'No matches. Try a shorter search or reset the filters.';
+ el('grid').textContent=matches.length?'':onlySaved&&!Object.keys(saved).length?'Bookmark a hook to save it here.':'No matches. Try another topic, reset filters or select All hooks.';
  for(const h of matches.slice(0,limit)){
   const card=document.createElement('article');
   card.innerHTML='<div class="row"><div><span class="tag"></span> &nbsp; <small></small></div><button class="icon">'+bookmark+'</button></div><button class="line"></button><footer><span></span><button>Customize ↗</button></footer>';
@@ -3310,17 +3405,23 @@ function render(){
    if(saved[h.id]&&saved[h.id]!==h.line)tag.textContent='Your draft';
   }
   card.querySelector('.line').onclick=card.querySelector('footer button').onclick=()=>edit(h);
+  if(activeScript){
+   const reason=document.createElement('div');
+   reason.className='reason';
+   reason.textContent='Matched on '+h.reason;
+   card.querySelector('.line').before(reason);
+  }
   el('grid').append(card);
  }
 }
 function reset(){
  for(const id of ['topic','format','style','sort'])el(id).selectedIndex=0;
  el('search').value='';
- limit=18;
+ limit=activeScript?6:18;
  render();
 }
 el('collection').onchange=()=>{refresh();reset()};
-el('saved').onclick=()=>{onlySaved=true;el('collection').value='all';refresh();reset()};
+el('saved').onclick=()=>{activeScript='';onlySaved=true;el('collection').value='all';refresh();reset()};
 el('all').onclick=()=>{onlySaved=false;reset()};
 el('clear').onclick=reset;
 el('more').onclick=()=>{limit+=18;render()};
